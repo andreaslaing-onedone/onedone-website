@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ONEdone – Small steps. Big goals.</title>
-  <meta name="description" content="ONEdone is the to-do list for iPhone where every finished task lifts you higher. Climb past real landmarks with Buddy, one small step at a time. Free on the App Store.">
+  <meta name="description" content="ONEdone is the to-do list for iPhone that shows you one task at a time. Every task you finish lifts you higher, past real landmarks, with Buddy at your side. Free on the App Store.">
   <meta property="og:title" content="ONEdone – Small steps. Big goals.">
-  <meta property="og:description" content="The to-do list where every task takes you higher. Free on the App Store.">
+  <meta property="og:description" content="One task at a time. Every task takes you higher. Free on the App Store.">
   <meta property="og:image" content="https://onedone.us/assets/og-small-steps.jpg">
   <link rel="canonical" href="https://onedone.us/">
   <meta property="og:url" content="https://onedone.us/">
   <meta name="theme-color" content="#070b16">
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="style.css?v=2">
-  <link rel="stylesheet" href="home.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="home.css?v=6">
 </head>
 <body class="night home">
 
@@ -21,7 +21,7 @@
   <div class="wrap">
     <a class="brand" href="#top"><img src="assets/logo-neon.png" alt="ONEdone" width="69" height="54"></a>
     <nav class="nav" aria-label="Main">
-      <a href="#climb">How it works</a>
+      <a href="#why">Why one thing</a>
       <a href="#features">Features</a>
       <a class="keep" href="band.html">ONE done Band</a>
       <a class="btn small" href="https://apps.apple.com/us/app/onedone-live-task/id6837410316" target="_blank" rel="noopener">Download</a>
@@ -30,61 +30,31 @@
 </header>
 
 <main id="top">
-  <div class="sky-hero big" id="sky">
-    <div class="dawn" aria-hidden="true"></div>
-    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-    <canvas class="sky" aria-hidden="true"></canvas>
-    <div class="wrap sky-grid">
-      <div class="sky-copy">
+  <!-- 1. Hero: the phone's mountain continues outside it; add tasks and the steps climb out of the phone -->
+  <div class="hero" id="hero">
+    <div class="hero-scene" id="hero-scene" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
         <p class="eyebrow rise" style="--d:0s">The to-do list that climbs</p>
-        <h1 class="mega"><span class="less rise" style="--d:.08s">Small steps.</span><span class="more rise" style="--d:.2s">Big goals.</span></h1>
-        <p class="lead rise" style="--d:.34s">Every task you finish lifts you higher. Climb past the Eiffel Tower, the Burj Khalifa and the Zugspitze, one small step at a time, with Buddy at your side.</p>
+        <h1 class="mega"><span class="l1 rise" style="--d:.08s">Small steps.</span><span class="l2 rise" style="--d:.2s">Big goals.<svg class="h-flag" viewBox="0 0 30 40" aria-hidden="true"><path d="M4 39V3" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M5 4l21 7-21 7z" fill="currentColor"/></svg></span></h1>
+        <p class="lead rise" style="--d:.34s">One task at a time. Every task you finish lifts you higher, past the Eiffel Tower, the Burj Khalifa and the Zugspitze, with Buddy at your side.</p>
         <div class="store rise" style="--d:.46s">
           <a class="store-btn" href="https://apps.apple.com/us/app/onedone-live-task/id6837410316" target="_blank" rel="noopener"><small>Download on the</small><b>App Store</b></a>
           <span class="store-meta">Free for iPhone<br>No account, no ads</span>
         </div>
-        <div class="try-climb rise" style="--d:.58s">
-          <p class="scribble">Tick a task and watch Buddy climb <svg viewBox="0 0 44 40" width="34" height="30" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5c16 0 27 9 27 27"/><path d="M23 24l9 9 7-11"/></svg></p>
-          <ul class="chips" id="chips"></ul>
-          <div class="alt" aria-hidden="true">
-            <span class="alt-label">Your height</span>
-            <b class="alt-n" id="alt-n">2,920 m</b>
-            <span class="alt-to" id="alt-to">42 m to the Zugspitze</span>
-            <span class="alt-bar"><i id="alt-bar"></i></span>
-          </div>
-          <p class="sr-only" id="climb-status" role="status"></p>
-        </div>
       </div>
-      <div class="stage rise" id="stage" style="--d:.3s">
-        <figure class="hero-phone">
-          <div class="phone"><img src="assets/app15/steps.webp" width="720" height="1539" alt="ONEdone start screen: your ONE task on a glass card, finished tasks as stairs up a mountain at sunset, Buddy on the steps and your height, 2,850 metres, next to the summit flag."></div>
-        </figure>
+      <div class="stage rise" id="stage" style="--d:.25s">
+        <div class="iphone" id="hero-phone"><div class="screen"><div class="scene"></div><div class="ui"></div></div></div>
         <div class="steps" id="steps" aria-hidden="true"></div>
-        <div class="buddy" id="buddy-fig" aria-hidden="true">
-          <div class="hop">
-            <span class="zz">z<i>z</i></span>
-            <span class="bubble">Zugspitze! 2,962 m</span>
-            <svg viewBox="0 0 60 92" width="46" height="70">
-              <g fill="none" stroke="#f4f6fb" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
-                <path class="arm-l" d="M30 44 L16 58"/>
-                <path class="arm-r" d="M30 44 L44 58"/>
-                <path d="M30 38 V64"/>
-                <path class="leg-l" d="M30 64 L20 88"/>
-                <path class="leg-r" d="M30 64 L40 88"/>
-              </g>
-              <circle cx="30" cy="20" r="16" fill="#fff" stroke="#0b0f1a" stroke-width="2.5"/>
-              <g class="eyes-open" fill="#0b0f1a"><circle cx="24.5" cy="19" r="2.6"/><circle cx="35.5" cy="19" r="2.6"/><path d="M24 26 q6 5 12 0" fill="none" stroke="#0b0f1a" stroke-width="2.2" stroke-linecap="round"/></g>
-              <g class="eyes-shut" fill="none" stroke="#0b0f1a" stroke-width="2.2" stroke-linecap="round"><path d="M21.5 20 q3 2.5 6 0"/><path d="M32.5 20 q3 2.5 6 0"/></g>
-            </svg>
-          </div>
-        </div>
+        <form class="adder" id="adder" autocomplete="off">
+          <label class="sr-only" for="task-in">Add a task</label>
+          <input id="task-in" maxlength="26" placeholder="Add a task, or just tap +" enterkeyhint="done">
+          <button type="submit" aria-label="Add the task and tick it off"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+        </form>
+        <p class="adder-hint" id="adder-hint">Add a task. Buddy climbs a step.</p>
+        <p class="sr-only" role="status" id="climb-status"></p>
       </div>
     </div>
-    <a class="scroll-cue" href="#climb" aria-label="Scroll to how it works"><span></span></a>
-    <svg class="ridge" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
-      <path class="far" d="M0 120 L120 70 L210 110 L330 40 L450 100 L560 60 L690 115 L820 50 L950 105 L1080 65 L1200 110 L1320 55 L1440 95 V180 H0Z"/>
-      <path class="near" d="M0 150 L150 105 L260 140 L400 95 L540 145 L680 110 L820 150 L960 100 L1100 140 L1240 108 L1440 145 V180 H0Z"/>
-    </svg>
   </div>
 
   <div class="ticker" aria-label="Landmarks you climb past in ONEdone">
@@ -96,62 +66,99 @@
     </ul>
   </div>
 
-  <section id="climb" class="show">
-    <div class="wrap show-grid">
-      <div class="show-copy reveal">
-        <p class="kicker">How it works</p>
-        <h2>Every task takes you higher.</h2>
-        <p class="sub">Your ONE task is worth 10 metres, every other task 5. Tick them off and watch your height grow on a real mountain map, from a diving tower to Mount Everest and beyond.</p>
+  <!-- 2. The idea, and what research says about doing many things at once -->
+  <section id="why" class="why">
+    <div class="wrap why-grid">
+      <div class="reveal">
+        <p class="kicker">Why one thing</p>
+        <h2>Too much at once is the problem. Not you.</h2>
+        <p class="sub">When everything is on the list, nothing gets done. ONEdone shows you one task at a time. The rest waits, blurred, until you are ready. Finish it, take the next, and every task lifts you a little higher.</p>
         <ol class="how-list">
-          <li><b>Pick your ONE thing.</b> The task that matters most gets its own glass card on top.</li>
+          <li><b>Pick your ONE thing.</b> The task that matters most gets its own card on top.</li>
           <li><b>Do it, tick it.</b> It turns into a stone step and Buddy climbs it.</li>
-          <li><b>Pass a landmark.</b> Each one you pass is a summit, with a certificate to keep.</li>
+          <li><b>Pass a landmark.</b> Each one is a summit, with a certificate to keep.</li>
         </ol>
       </div>
-      <div class="show-phone reveal">
-        <img class="float" src="assets/app15/higher.webp" width="720" height="1539" loading="lazy" alt="The climb map: your height, 2,850 metres, higher than the Burj Khalifa, with a dotted path past Berlin TV Tower, Burj Khalifa and Mont Blanc up to the Zugspitze.">
-        <span class="badge b1">Today <b>+15 m</b></span>
-        <span class="badge b2">Next: Zugspitze <b>112 m to go</b></span>
+      <div class="focus-vis reveal" aria-hidden="true">
+        <span class="fz f1">Answer 14 emails</span><span class="fz f2">Gym at 6 pm</span><span class="fz f3">Call the bank</span><span class="fz f4">Plan the trip</span><span class="fz f5">Fix the bike</span><span class="fz f6">Taxes</span>
+        <div class="fz-one"><small>ONE TASK · +10 METRES</small><span><i></i>Write the report</span></div>
       </div>
     </div>
+    <div class="wrap studies">
+      <article class="study reveal">
+        <p class="uni">Stanford University · 2009</p>
+        <h3>Juggling many things makes you worse at each one.</h3>
+        <p>People who regularly took in several streams of information at once did worse at switching between tasks and at ignoring distractions than people who preferred one task at a time.</p>
+        <p class="cite">Ophir, Nass &amp; Wagner, <i>PNAS</i> 106 (2009). <a href="https://news.stanford.edu/stories/2009/08/multitask-research-study-082409" target="_blank" rel="noopener">Stanford report</a></p>
+      </article>
+      <article class="study big reveal" style="--d:.1s">
+        <p class="uni">University of Michigan · 2001</p>
+        <p class="stat"><b>40%</b> of productive time</p>
+        <h3>Every switch between tasks costs time.</h3>
+        <p>In four experiments people lost time on every switch, more so with harder tasks. Researcher David Meyer estimates that switching back and forth can cost up to 40% of someone's productive time.</p>
+        <p class="cite">Rubinstein, Meyer &amp; Evans, <i>Journal of Experimental Psychology</i> (2001). <a href="https://www.apa.org/topics/research/multitasking" target="_blank" rel="noopener">American Psychological Association</a></p>
+      </article>
+    </div>
+    <p class="wrap note-small">These studies look at multitasking in general. They were not made with ONEdone.</p>
   </section>
 
-  <section id="skies" class="show skies">
-    <div class="sky-tint" aria-hidden="true"></div>
-    <div class="wrap show-grid flip">
-      <div class="show-copy reveal">
-        <p class="kicker">Your world</p>
-        <h2>Day, night and aurora.</h2>
-        <p class="sub">Your start screen lives under its own sky. The starry night is free. Golden hour, aurora and snowfall come with Pro, and the whole page changes with them.</p>
-        <div class="swatches" role="group" aria-label="Try a sky">
-          <button type="button" class="sw on" data-sky="night" aria-pressed="true"><i></i>Night</button>
-          <button type="button" class="sw" data-sky="golden" aria-pressed="false"><i></i>Golden hour</button>
-          <button type="button" class="sw" data-sky="aurora" aria-pressed="false"><i></i>Aurora</button>
-          <button type="button" class="sw" data-sky="snow" aria-pressed="false"><i></i>Snowfall</button>
+  <!-- 3. The mountain starts on the phone and opens up as you scroll -->
+  <section id="climb" class="zoom-sec" aria-label="How the mountain grows">
+    <div class="zoom-sticky">
+      <div class="zoom-stage" id="zoom-stage">
+        <div class="zoom-scene" id="zoom-scene" aria-hidden="true"></div>
+        <div class="zoom-dim" id="zoom-dim" aria-hidden="true"></div>
+        <div class="iphone" id="zoom-phone" aria-hidden="true"><div class="screen clear"><div class="ui"></div></div></div>
+        <div class="marks" id="marks" aria-hidden="true"></div>
+      </div>
+      <div class="zoom-copy wrap">
+        <p class="kicker">How it works</p>
+        <div class="zc-wrap">
+          <h2 class="zc on" data-i="0">It starts on your iPhone.</h2>
+          <h2 class="zc" data-i="1">Every task adds metres.</h2>
+          <h2 class="zc" data-i="2">And the mountain keeps growing.</h2>
         </div>
-      </div>
-      <div class="show-phone reveal">
-        <img class="float" src="assets/app15/aurora.webp" width="720" height="1539" loading="lazy" alt="The start screen under green northern lights: Buddy floats down on a red parachute next to the stone steps of finished tasks.">
+        <p class="zoom-sub">Your ONE task is worth 10 metres, every other task 5. Climb past real landmarks, from a diving tower to Mount Everest and the Moon.</p>
       </div>
     </div>
   </section>
 
-  <section class="show pair-sec">
+  <!-- 4. Skies: the scene on the phone, and its sky all around it -->
+  <section id="skies" class="skies3">
+    <div class="skies-scene" id="skies-scene" aria-hidden="true"></div>
+    <div class="wrap skies-head reveal">
+      <p class="kicker">Your world</p>
+      <h2>Day, night and aurora.</h2>
+      <p class="sub">Your mountain lives under a real sky. By the clock it is sunrise, day, sunset and night, for free. With Pro: golden hour, the northern lights and snowfall.</p>
+      <div class="swatches" role="group" aria-label="Choose a sky">
+        <span class="sw-label">Free</span>
+        <button type="button" class="sw" data-sky="morning" aria-pressed="false"><i></i>Sunrise</button>
+        <button type="button" class="sw" data-sky="day" aria-pressed="false"><i></i>Day</button>
+        <button type="button" class="sw" data-sky="evening" aria-pressed="false"><i></i>Sunset</button>
+        <button type="button" class="sw on" data-sky="night" aria-pressed="true"><i></i>Night</button>
+        <span class="sw-label pro">Pro</span>
+        <button type="button" class="sw" data-sky="golden" aria-pressed="false"><i></i>Golden hour</button>
+        <button type="button" class="sw" data-sky="aurora" aria-pressed="false"><i></i>Aurora</button>
+        <button type="button" class="sw" data-sky="snow" aria-pressed="false"><i></i>Snowfall</button>
+      </div>
+    </div>
+    <div class="skies-phone-wrap">
+      <div class="iphone" id="skies-phone"><div class="screen clear"><div class="ui"></div></div></div>
+    </div>
+  </section>
+
+  <!-- 5. Your climb: map, certificate, stats -->
+  <section class="show trio-sec">
     <div class="wrap">
       <div class="pair-head reveal">
         <p class="kicker">Proof of every step</p>
         <h2>A certificate for every summit.</h2>
-        <p class="sub">Reach a landmark and Buddy hands you a summit certificate. Share the picture, your tasks stay on your iPhone. Then watch your whole climb play back like a film.</p>
+        <p class="sub">Your height on a real map, a certificate for every landmark you pass, and your whole climb played back like a film. Share the picture, your tasks stay on your iPhone.</p>
       </div>
-      <div class="duo">
-        <figure class="reveal">
-          <img src="assets/app15/summit.webp" width="720" height="1539" loading="lazy" alt="Summit certificate for the Burj Khalifa, 828 metres, reached on October 17, 2026 after 18 days with ONEdone, with a Share button.">
-          <figcaption>Share the summit, not your list.</figcaption>
-        </figure>
-        <figure class="reveal" style="--d:.12s">
-          <img src="assets/app15/climb.webp" width="720" height="1539" loading="lazy" alt="Grow tab: your climb this month, this year, your best day and days climbed, a button to watch your whole climb and a list of your summits.">
-          <figcaption>This month, this year, your best day.</figcaption>
-        </figure>
+      <div class="trio">
+        <figure class="reveal"><img src="assets/app15/higher.webp" width="720" height="1539" loading="lazy" alt="The climb map: your height, 2,850 metres, higher than the Burj Khalifa, on a dotted path up to the Zugspitze."><figcaption>Your height on the map</figcaption></figure>
+        <figure class="reveal mid" style="--d:.1s"><img src="assets/app15/summit.webp" width="720" height="1539" loading="lazy" alt="Summit certificate for the Burj Khalifa, 828 metres, with a Share button."><figcaption>A certificate to share</figcaption></figure>
+        <figure class="reveal" style="--d:.2s"><img src="assets/app15/climb.webp" width="720" height="1539" loading="lazy" alt="Your climb this month and this year, your best day and the days you climbed, with a button to watch your whole climb."><figcaption>Watch your whole climb</figcaption></figure>
       </div>
     </div>
   </section>
@@ -165,22 +172,91 @@
         <p class="quote">"A small start counts." <span>Buddy</span></p>
       </div>
       <div class="show-phone reveal">
-        <img class="float" src="assets/app15/plan.webp" width="720" height="1539" loading="lazy" alt="Plan tab with goals, lists for shopping, a morning routine, after school and household, and routines. Buddy says: A small start counts.">
+        <img class="float" src="assets/app15/plan.webp" width="720" height="1539" loading="lazy" alt="Plan tab with goals, lists for shopping, a morning routine, after school and household, and routines.">
       </div>
     </div>
   </section>
 
+  <!-- 6. Everything inside, Free and Pro -->
   <section id="features" class="more-sec">
     <div class="wrap">
-      <h2 class="reveal">And Buddy helps along the way.</h2>
-      <div class="cards">
-        <article class="card reveal"><span class="ico" aria-hidden="true">1</span><h3>Your ONE thing</h3><p>Pick the task that matters most today. It sits on top, and Buddy waits beside it until you start.</p></article>
-        <article class="card reveal" style="--d:.06s"><span class="ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Talk, Buddy writes the list</h3><p>Tell him your day or paste a note. He picks out the tasks, right on your iPhone.</p></article>
-        <article class="card reveal" style="--d:.12s"><span class="ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h3>Focus together</h3><p>Start a focus timer and Buddy works with you. It stays on your Lock Screen and in the Dynamic Island.</p></article>
-        <article class="card reveal" style="--d:.18s"><span class="ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></span><h3>Widgets and Siri</h3><p>Tick tasks right from the Home Screen widget. Siri and Shortcuts, English and German.</p></article>
+      <p class="kicker reveal">Everything inside</p>
+      <h2 class="reveal">Small app. A lot of help.</h2>
+      <div class="feat-grid">
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.4 2.4 4.8-5"/></svg></span><h3>One task at a time</h3><p>Only what matters now. The rest waits, blurred.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 20l6-10 4 6 3-4 5 8z"/></svg></span><h3>Metres for every task</h3><p>+10 m for your ONE task, +5 m for the rest.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M6 21V4M6 5l11 4-11 4"/></svg></span><h3>Real landmarks</h3><p>From a diving tower to Everest and the Moon.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5 4.5 2.5L15 13.5"/></svg></span><h3>Summit certificates</h3><p>A picture for every landmark, ready to share.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><h3>Watch your climb</h3><p>Your month and your year as a time-lapse.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></span><h3>Seven skies</h3><p>By the clock for free. Golden hour, aurora and snow with Pro.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Buddy writes the list</h3><p>Say your day or paste a note. He finds the tasks.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h3>Focus timer</h3><p>On your Lock Screen and in the Dynamic Island.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></span><h3>Widgets</h3><p>Tick tasks right from your Home Screen.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></span><h3>Lists and routines</h3><p>Set up once, add to today with one tap.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Calendar and Reminders</h3><p>Your day next to your tasks, if you allow it.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/></svg></span><h3>Siri, Shortcuts, iCloud</h3><p>Ask Siri, automate it, sync to your own iCloud.</p></article>
+      </div>
+
+      <div class="plans reveal">
+        <div class="plan free">
+          <h3>Free</h3>
+          <p class="plan-sub">Everything you need to start climbing.</p>
+          <ul><li>Up to 6 tasks a day</li><li>The climb, landmarks and certificates</li><li>Sunrise, day, sunset and night, by the clock</li><li>Buddy, focus timer, widgets</li></ul>
+        </div>
+        <div class="plan pro">
+          <h3>Pro</h3>
+          <p class="plan-sub">Your mountain in its best light.</p>
+          <ul><li>Unlimited tasks</li><li>Golden hour, aurora and snowfall</li><li>Cinematic graphics: more stars, light rays, depth when you tilt</li><li>Every outfit for Buddy</li><li>Your calendar next to your tasks</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Next: Buddy as a personal assistant -->
+  <section class="show buddy-next">
+    <div class="wrap show-grid flip">
+      <div class="show-copy reveal">
+        <p class="kicker">Coming next</p>
+        <h2>Buddy, your personal assistant.</h2>
+        <p class="sub">Tell Buddy your day in your own words. He hears the tasks, notes the dates and times and what is important, and puts them on your list. Next, he plans your morning around your ONE task and keeps you on track.</p>
+        <ul class="ticks"><li>Talk or type, he finds the tasks</li><li>Dates, times and priorities, sorted</li><li>All on your iPhone, nothing leaves it</li></ul>
+      </div>
+      <div class="show-phone reveal">
+        <div class="iphone shot float"><div class="screen"><img src="assets/app15/buddy-voice.webp" width="720" height="1565" loading="lazy" alt="Buddy listened to a spoken note and found four tasks: call the dentist tomorrow, pick up the kids at 15:00, send the invoice to Mark (important), buy milk on the way home. He asks: Shall I add them?"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. It is in the App Store -->
+  <section class="store-sec">
+    <div class="wrap">
+      <p class="kicker reveal">Out now</p>
+      <h2 class="reveal">On the App Store.</h2>
+      <div class="appcard reveal">
+        <div class="app-top">
+          <img class="appicon" src="assets/app-icon.webp" width="128" height="128" alt="ONEdone app icon">
+          <div class="app-meta">
+            <h3>ONEdone- Live task</h3>
+            <p>Laing Innotech GmbH u. Co. KG</p>
+            <p class="app-cat">Productivity</p>
+          </div>
+          <a class="get" href="https://apps.apple.com/us/app/onedone-live-task/id6837410316" target="_blank" rel="noopener">Get</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Price</dt><dd>Free</dd></div>
+          <div><dt>Age</dt><dd>4+</dd></div>
+          <div><dt>Category</dt><dd>Productivity</dd></div>
+          <div><dt>Languages</dt><dd>EN, DE</dd></div>
+          <div><dt>Requires</dt><dd>iOS 17</dd></div>
+        </dl>
+        <div class="shots" tabindex="0" role="group" aria-label="Screens of the app, scroll sideways">
+          <img src="assets/app15/steps.webp" width="720" height="1539" loading="lazy" alt="Start screen with your ONE task and the stairs of finished tasks">
+          <img src="assets/app15/higher.webp" width="720" height="1539" loading="lazy" alt="Climb map">
+          <img src="assets/app15/aurora.webp" width="720" height="1539" loading="lazy" alt="Start screen under the northern lights">
+          <img src="assets/app15/climb.webp" width="720" height="1539" loading="lazy" alt="Your climb in numbers">
+          <img src="assets/app15/summit.webp" width="720" height="1539" loading="lazy" alt="Summit certificate">
+          <img src="assets/app15/plan.webp" width="720" height="1539" loading="lazy" alt="Plan tab">
+        </div>
       </div>
     </div>
   </section>
@@ -196,7 +272,7 @@
     <div class="wrap tease-grid">
       <img class="reveal" src="assets/01-hero.jpg" width="1600" height="900" loading="lazy" alt="ONE done Band: a small e-ink wearable with three buttons">
       <div class="reveal">
-        <h2>Next: ONE done on your wrist.</h2>
+        <h2>Then: ONE done on your wrist.</h2>
         <p class="sub">We're building a small e-ink band that shows your next task, with three buttons and nothing else. Plan in the app, get it done without your phone.</p>
         <div class="store">
           <a class="btn ghost" href="band.html">See the band</a>
@@ -222,251 +298,8 @@
   </div>
 </footer>
 
-<script>
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  let dawn = 0; // 0 = night, 1 = sunrise (set by the climb, read by the sky)
-
-  // Starry sky like the app's night scene. Stars drift with the pointer; a click sends a shooting star.
-  const sky = (() => {
-    const hero = document.getElementById('sky');
-    const c = hero.querySelector('canvas.sky');
-    const ctx = c.getContext('2d');
-    let stars = [], w = 0, h = 0, shots = [], next = 0, on = true, running = false;
-    let px = 0, py = 0, tx = 0, ty = 0;
-    function size() {
-      const r = c.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
-      w = r.width; h = r.height;
-      c.width = w * d; c.height = h * d;
-      ctx.setTransform(d, 0, 0, d, 0, 0);
-      const n = Math.round(w * h / 4800);
-      stars = Array.from({ length: n }, () => ({
-        x: Math.random() * w, y: Math.random() * h * .85,
-        r: Math.random() < .08 ? 1.7 : .5 + Math.random() * .9,
-        z: .2 + Math.random() * .8, p: Math.random() * 6.28, s: .4 + Math.random() * 1.4,
-      }));
-    }
-    function shoot(x, y) { shots.push({ x, y, t0: performance.now() }); kick(); }
-    function frame(t) {
-      running = false;
-      px += (tx - px) * .06; py += (ty - py) * .06;
-      ctx.clearRect(0, 0, w, h);
-      const fade = 1 - .7 * dawn;
-      ctx.fillStyle = '#fff';
-      for (const s of stars) {
-        const tw = calm.matches ? .75 : .45 + .55 * Math.abs(Math.sin(s.p + t / 1000 * s.s));
-        ctx.globalAlpha = tw * fade;
-        ctx.beginPath(); ctx.arc(s.x - px * 26 * s.z, s.y - py * 18 * s.z, s.r, 0, 6.28); ctx.fill();
-      }
-      if (!calm.matches && t > next) { shots.push({ x: w * (.15 + Math.random() * .6), y: h * (.05 + Math.random() * .25), t0: t }); next = t + 6000 + Math.random() * 7000; }
-      shots = shots.filter((s) => {
-        const k = (t - s.t0) / 900;
-        if (k > 1 || k < 0) return k < 0;
-        const x = s.x + k * 220, y = s.y + k * 90;
-        const g = ctx.createLinearGradient(x - 90, y - 37, x, y);
-        g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(255,255,255,.95)');
-        ctx.globalAlpha = (1 - k) * fade + .15; ctx.strokeStyle = g; ctx.lineWidth = 1.8;
-        ctx.beginPath(); ctx.moveTo(x - 90, y - 37); ctx.lineTo(x, y); ctx.stroke();
-        return true;
-      });
-      ctx.globalAlpha = 1;
-      if (on && (!calm.matches || shots.length)) kick();
-    }
-    function kick() { if (!running) { running = true; requestAnimationFrame(frame); } }
-    size();
-    next = performance.now() + 2500;
-    kick();
-    addEventListener('resize', () => { size(); kick(); });
-    calm.addEventListener('change', kick);
-    new IntersectionObserver(([e]) => { on = e.isIntersecting; if (on) kick(); }).observe(c);
-    hero.addEventListener('pointermove', (e) => {
-      if (e.pointerType !== 'mouse') return;
-      const r = hero.getBoundingClientRect();
-      tx = (e.clientX - r.left) / r.width - .5; ty = (e.clientY - r.top) / r.height - .5;
-      kick();
-    });
-    hero.addEventListener('click', (e) => {
-      if (calm.matches || e.target.closest('a, button')) return;
-      const r = c.getBoundingClientRect();
-      shoot(e.clientX - r.left - 160, e.clientY - r.top - 65);
-    });
-    return { kick };
-  })();
-
-  // Buddy's climb: every ticked task becomes a stone step that comes out of the phone, worth metres like in the app.
-  (() => {
-    const tasks = [
-      { t: 'Call grandma', m: 10 }, { t: 'Pack the bag', m: 5 }, { t: 'Practise Spanish', m: 10 },
-      { t: 'Go for a run', m: 10 }, { t: 'Water the plants', m: 10 },
-    ];
-    const START = 2920, GOAL = 2962, PEAK = 'Zugspitze';
-    const done = [];
-    const stage = document.getElementById('stage');
-    const phone = stage.querySelector('.phone');
-    const stepsEl = document.getElementById('steps');
-    const buddy = document.getElementById('buddy-fig');
-    const chips = document.getElementById('chips');
-    const status = document.getElementById('climb-status');
-    const hero = document.getElementById('sky');
-    const altN = document.getElementById('alt-n'), altTo = document.getElementById('alt-to'), altBar = document.getElementById('alt-bar');
-    const fmt = (n) => n.toLocaleString('en-US') + ' m';
-    let geo = null, shown = START;
-
-    // A first step right at the phone (the app's own steps continue here), then ghost steps: the way up
-    const base = document.createElement('div');
-    base.className = 'step base';
-    base.innerHTML = '<span class="label">Write the report</span>';
-    stepsEl.appendChild(base);
-    const slots = tasks.map((_, i) => {
-      const top = i === tasks.length - 1;
-      const el = document.createElement('div');
-      el.className = 'step ghost' + (top ? ' top' : '');
-      el.innerHTML = '<span class="label"></span>' + (top ? '<span class="flag"><em>' + PEAK + '</em></span>' : '');
-      stepsEl.appendChild(el);
-      return el;
-    });
-
-    function layout() {
-      const s = stage.getBoundingClientRect(), p = phone.getBoundingClientRect();
-      const wide = innerWidth > 900;
-      const ox = p.right - s.left + (wide ? 8 : -p.width * .25), oy = p.top - s.top + p.height * .835;
-      const n = tasks.length;
-      const sw = Math.max(108, Math.min(168, s.width * .3)), sh = Math.max(30, Math.min(38, s.width * .07));
-      const extra = wide ? Math.max(0, Math.min(80, innerWidth - s.right - 16)) : 0;
-      const room = Math.max(s.width + extra - ox - sw, 40);
-      const dx = room / n, dy = (oy - Math.max(120, s.height * .22)) / n;
-      const cx = p.left - s.left + p.width * .55;
-      geo = { ox, oy, sw, sh, dx, dy };
-      [base, ...slots].forEach((el, k) => {
-        const x = ox + k * dx, y = oy - k * dy;
-        el.style.width = sw + 'px'; el.style.height = sh + 'px';
-        el.style.left = x + 'px'; el.style.top = y + 'px';
-        el.style.setProperty('--fx', (cx - x - sw / 2) + 'px');
-        el.style.setProperty('--fy', (oy - y) + 'px');
-      });
-      placeBuddy(false);
-    }
-    function spot(k) {
-      // k = number of tasks done; 0 = asleep on the first step by the phone
-      return { x: geo.ox + k * geo.dx + geo.sw / 2 - 23, y: geo.oy - k * geo.dy - 66 };
-    }
-    function placeBuddy(jump) {
-      const p = spot(done.length);
-      buddy.style.transform = 'translate(' + p.x + 'px,' + p.y + 'px)';
-      if (jump && !calm.matches) {
-        buddy.classList.remove('jump'); void buddy.offsetWidth; buddy.classList.add('jump');
-      }
-    }
-    function height() { return START + done.reduce((a, i) => a + tasks[i].m, 0); }
-    function drawAlt() {
-      const h = height(), left = Math.max(0, GOAL - h);
-      altTo.textContent = left ? left + ' m to the ' + PEAK : 'Summit: ' + PEAK + ', ' + fmt(GOAL);
-      altBar.style.width = Math.min(100, (h - START) / (GOAL - START) * 100) + '%';
-      altN.parentElement.classList.toggle('peak', !left);
-      const from = shown, to = h, t0 = performance.now();
-      shown = h;
-      if (calm.matches || from === to) { altN.textContent = fmt(to); return; }
-      (function run(t) {
-        const k = Math.min(1, (t - t0) / 700), e = 1 - Math.pow(1 - k, 3);
-        altN.textContent = fmt(Math.round(from + (to - from) * e));
-        if (k < 1) requestAnimationFrame(run);
-      })(t0);
-    }
-    function drawChips() {
-      chips.innerHTML = tasks.map((x, i) => {
-        const d = done.includes(i);
-        return '<li><button type="button" class="chip' + (d ? ' on' : '') + '" data-i="' + i + '" aria-pressed="' + d + '"' + (d ? ' disabled' : '') + '><span class="tick"></span>' + x.t + '<small>+' + x.m + ' m</small></button></li>';
-      }).join('') + (done.length === tasks.length ? '<li><button type="button" class="chip again" data-again>Start over</button></li>' : '');
-    }
-    function setDawn() {
-      dawn = done.length / tasks.length;
-      hero.style.setProperty('--dawn', dawn);
-      sky.kick();
-    }
-    function pop(text, el) {
-      if (calm.matches) return;
-      const b = document.createElement('span');
-      b.className = 'pop'; b.textContent = text;
-      el.appendChild(b);
-      b.addEventListener('animationend', () => b.remove());
-    }
-    function confetti() {
-      if (calm.matches) return;
-      const colors = ['#3ee06a', '#ffd54a', '#ff7a59', '#7cc4ff', '#ffffff', '#e8650a'];
-      for (let i = 0; i < 46; i++) {
-        const c = document.createElement('i');
-        c.className = 'confetti';
-        const a = Math.random() * Math.PI - Math.PI, v = 70 + Math.random() * 120;
-        c.style.setProperty('--x', Math.cos(a) * v + 'px');
-        c.style.setProperty('--y', Math.sin(a) * v - 30 + 'px');
-        c.style.setProperty('--r', (Math.random() * 720 - 360) + 'deg');
-        c.style.background = colors[i % colors.length];
-        c.style.animationDelay = Math.random() * .12 + 's';
-        buddy.appendChild(c);
-        c.addEventListener('animationend', () => c.remove());
-      }
-    }
-    function tick(i) {
-      if (done.includes(i)) return;
-      const slot = slots[done.length];
-      done.push(i);
-      slot.querySelector('.label').textContent = tasks[i].t;
-      slot.classList.remove('ghost', 'out');
-      void slot.offsetWidth;
-      slot.classList.add('out');
-      buddy.classList.add('awake');
-      const last = done.length === tasks.length;
-      setTimeout(() => {
-        placeBuddy(true);
-        pop('+' + tasks[i].m + ' m', slot);
-        drawAlt();
-        if (last) { buddy.classList.add('cheer'); confetti(); }
-      }, calm.matches ? 0 : 420);
-      setDawn();
-      drawChips();
-      status.textContent = tasks[i].t + ' done, plus ' + tasks[i].m + ' metres. ' + (last ? 'Summit reached: ' + PEAK + ', ' + fmt(GOAL) + '.' : 'Buddy climbs one step.');
-    }
-    function reset() {
-      done.length = 0;
-      slots.forEach((el) => { el.className = 'step ghost' + (el.querySelector('.flag') ? ' top' : ''); el.querySelector('.label').textContent = ''; });
-      buddy.classList.remove('awake', 'cheer');
-      placeBuddy(false);
-      setDawn(); drawChips(); drawAlt();
-      status.textContent = 'Started over. Back to ' + fmt(START) + '.';
-      chips.querySelector('button').focus();
-    }
-    chips.addEventListener('click', (e) => {
-      const b = e.target.closest('button');
-      if (!b) return;
-      if (b.hasAttribute('data-again')) return reset();
-      tick(+b.dataset.i);
-    });
-    drawChips();
-    const img = phone.querySelector('img');
-    if (img.complete) layout(); else img.addEventListener('load', layout);
-    layout();
-    addEventListener('resize', layout);
-    requestAnimationFrame(() => stage.classList.add('ready'));
-  })();
-
-  // Sections fade in as they scroll into view
-  (() => {
-    const els = document.querySelectorAll('.reveal');
-    if (calm.matches || !('IntersectionObserver' in window)) { els.forEach((el) => el.classList.add('in')); return; }
-    const io = new IntersectionObserver((list) => list.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px' });
-    els.forEach((el) => io.observe(el));
-  })();
-
-  // Try a sky: the swatches tint the section like the app's skies
-  (() => {
-    const sec = document.getElementById('skies');
-    sec.addEventListener('click', (e) => {
-      const b = e.target.closest('.sw');
-      if (!b) return;
-      sec.dataset.sky = b.dataset.sky;
-      sec.querySelectorAll('.sw').forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
-    });
-  })();
-</script>
+<script src="mountain.js?v=4"></script>
+<script src="home.js?v=7"></script>
 <script src="fun.js?v=2" defer></script>
 </body>
 </html>
