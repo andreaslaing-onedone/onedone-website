@@ -47,7 +47,7 @@
     el.innerHTML =
       '<div class="island"></div>' +
       '<div class="status"><b>9:41</b><span class="st-r">' + I.signal + I.wifi + I.battery + '</span></div>' +
-      '<div class="topbar"><span class="g gear">' + I.gear + '</span><span class="g plus">' + I.plus + '</span><span class="g pair">' + I.timer + I.dots + '</span></div>' +
+      '<div class="topbar"><span class="g gear">' + I.gear + '</span><span class="g gadd">' + I.plus + '</span><span class="g pair">' + I.timer + I.dots + '</span></div>' +
       '<div class="wait w1">Gym at 6 pm</div><div class="wait w2">Call the bank</div>' +
       '<div class="one"><small>ONE TASK · +10 METRES</small><div class="one-row"><i class="ring"></i><b class="one-text">' + esc(o.one) + '</b>' + I.refresh + '</div></div>' +
       '<div class="summit"><svg class="pole" viewBox="0 0 20 30" aria-hidden="true"><path d="M2 30V3" stroke="#fff" stroke-width="1.6" opacity=".9"/><path d="M2 3l15 5-15 5z" fill="#4ddb8c"/></svg>' +

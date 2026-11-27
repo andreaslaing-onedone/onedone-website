@@ -36,8 +36,8 @@
   border-radius: calc(22 * var(--pt)); background: rgba(0,0,0,.38); box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); color: #4ddb8c; }
 .ui .g svg { width: calc(21 * var(--pt)); height: calc(21 * var(--pt)); }
 .ui .gear { left: calc(16 * var(--pt)); width: calc(44 * var(--pt)); }
-.ui .plus { left: calc(149 * var(--pt)); width: calc(104 * var(--pt)); box-shadow: inset 0 0 0 1px rgba(77,219,140,.45), 0 0 calc(18 * var(--pt)) rgba(77,219,140,.25); }
-.ui .plus svg { width: calc(25 * var(--pt)); height: calc(25 * var(--pt)); stroke-width: 2.4; }
+.ui .gadd { left: calc(149 * var(--pt)); width: calc(104 * var(--pt)); box-shadow: inset 0 0 0 1px rgba(77,219,140,.45), 0 0 calc(18 * var(--pt)) rgba(77,219,140,.25); }
+.ui .gadd svg { width: calc(25 * var(--pt)); height: calc(25 * var(--pt)); stroke-width: 2.4; }
 .ui .pair { right: calc(16 * var(--pt)); width: calc(94 * var(--pt)); }
 .ui .wait { position: absolute; left: 50%; transform: translateX(-50%); display: flex; align-items: center; justify-content: center; white-space: nowrap;
   background: rgba(0,0,0,.36); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
