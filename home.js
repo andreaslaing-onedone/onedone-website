@@ -207,11 +207,11 @@
       const r = rectIn(phone, stage);
       Object.assign(dim.style, { left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px' });
       scene.resize();
-      const W = stage.clientWidth, seen = {};
+      const W = stage.clientWidth, seen = {}, placed = [];
       marks.innerHTML = '';
-      scene.peaks().forEach((p) => {
-        if (seen[p.tile] || !(p.tile in NAMES) || p.x < 40 || p.x > W - 40) return;
-        seen[p.tile] = 1;
+      scene.peaks().sort((a, b) => (a.tile === 0 ? -1 : b.tile === 0 ? 1 : 0)).forEach((p) => {
+        if (seen[p.tile] || !(p.tile in NAMES) || p.x < 40 || p.x > W - 40 || placed.some((x) => Math.abs(x - p.x) < 190)) return;
+        seen[p.tile] = 1; placed.push(p.x);
         const m = document.createElement('div');
         m.className = 'mark' + (p.tile === 0 ? ' home' : '') + (p.x > W * .62 ? ' left' : '');
         m.style.left = p.x + 'px'; m.style.top = p.y + 'px';
