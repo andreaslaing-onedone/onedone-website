@@ -329,3 +329,21 @@ h1.mega .l2 { display: inline-flex; align-items: flex-end; white-space: nowrap; 
   .reveal { opacity: 1; transform: none; transition: none; }
   .buddy, .top-flag, .feat, .sw, .zc { transition: none; }
 }
+
+/* App focus (2026-11-28): prices, Android soon, "maybe later" note */
+#pro { scroll-margin-top: 90px; }
+.plan .price { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 2px 0 6px; color: var(--dim); font-size: .95rem; }
+.plan .price span { white-space: nowrap; }
+.plan .price b { color: #fff; font-size: 1.35rem; letter-spacing: -.02em; }
+.plan.pro .pro-get { margin-top: 22px; }
+.plans-note { margin: 16px auto 0; max-width: 60ch; text-align: center; color: var(--dim); font-size: .85rem; }
+.android-soon { display: inline-flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 6px 10px; margin: 28px auto 0; padding: 12px 20px; border-radius: 22px; background: rgba(62,224,106,.08); box-shadow: inset 0 0 0 1px rgba(62,224,106,.25); color: var(--dim); font-size: .95rem; }
+.android-soon b { color: #fff; }
+.android-soon a { color: #9dffbf; text-underline-offset: 3px; }
+.android-soon .pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--accent, #3ee06a); box-shadow: 0 0 0 0 rgba(62,224,106,.6); animation: soon-pulse 2s ease-out infinite; }
+@keyframes soon-pulse { to { box-shadow: 0 0 0 12px rgba(62,224,106,0); } }
+.final-note { margin-top: 16px; color: var(--dim); font-size: .9rem; }
+.later { padding: 22px 0 26px; text-align: center; border-top: 1px solid rgba(255,255,255,.07); }
+.later p { margin: 0 auto; max-width: 62ch; color: var(--dim); font-size: .88rem; }
+.later b { color: #c9d2e0; font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .android-soon .pulse { animation: none; } }
