@@ -1,0 +1,56 @@
+/* "What can the app do?" help page (guide.html) */
+.g-hero { padding: 130px 0 30px; text-align: center; background: radial-gradient(80% 55% at 50% 0%, rgba(62,224,106,.13), transparent 70%); }
+.g-title { font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: 1.02; letter-spacing: -.045em; font-weight: 800; margin: 0 auto 18px; }
+.g-sub { margin: 0 auto 28px; max-width: 44ch; font-size: 1.2rem; }
+.lang { display: inline-flex; gap: 4px; padding: 4px; border-radius: var(--r-pill); background: rgba(255,255,255,.06); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+.lang button { border: 0; cursor: pointer; padding: 11px 22px; border-radius: var(--r-pill); background: transparent; color: var(--dim); font: 700 1rem var(--font-round); transition: background .2s, color .2s; }
+.lang button:hover { color: var(--text); }
+.lang button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+.lang button:focus-visible, .g-film:focus-visible, .g-jump a:focus-visible { outline: 3px solid var(--accent-hi); outline-offset: 3px; }
+.g-hint { margin: 16px auto 0; color: var(--dim); font-size: .92rem; }
+.g-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 920px; margin: 34px auto 0; }
+.g-jump a { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 7px; border-radius: var(--r-pill); background: rgba(255,255,255,.05); box-shadow: inset 0 0 0 1px rgba(255,255,255,.1); color: var(--text); text-decoration: none; font-size: .95rem; transition: background .2s; }
+.g-jump a:hover { background: rgba(62,224,106,.12); }
+.g-jump a b { font-weight: 500; }
+.g-jump a span { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: rgba(62,224,106,.16); color: var(--accent); font: 800 .8rem var(--font-round); }
+
+.g-list { padding: 30px 0 20px; }
+.g-item { display: grid; grid-template-columns: 290px 1fr; grid-template-rows: 1fr auto auto 1fr; grid-template-areas: "film ." "film head" "film do" "film ."; column-gap: 64px; max-width: 920px; margin: 0 auto; padding: 56px 0; border-top: 1px solid var(--hair); scroll-margin-top: 70px; }
+.g-item:nth-child(even) { grid-template-columns: 1fr 290px; grid-template-areas: ". film" "head film" "do film" ". film"; }
+.g-film { grid-area: film; position: relative; width: 100%; aspect-ratio: 420 / 746; border: 7px solid #090b10; border-radius: 34px; overflow: hidden; background: #05070c; cursor: pointer;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.17), 0 40px 80px -30px rgba(0,0,0,.85), 0 0 90px -30px rgba(62,224,106,.3); }
+.g-film video { display: block; width: 100%; height: 100%; object-fit: cover; background: #05070c; }
+.g-play { position: absolute; left: 50%; top: 50%; width: 66px; height: 66px; margin: -33px 0 0 -33px; border-radius: 50%; display: grid; place-items: center; padding-left: 4px; color: #fff;
+  background: rgba(5,8,17,.62); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.35); opacity: 0; transition: opacity .2s; pointer-events: none; }
+.g-film.is-paused .g-play { opacity: 1; }
+.g-head { grid-area: head; }
+.g-do { grid-area: do; }
+.g-num { margin-bottom: 10px; font: 700 .8rem var(--font-round); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.guide-page .g-item .g-h { font-size: clamp(1.8rem, 3.4vw, 2.5rem); line-height: 1.06; margin-bottom: 12px; }
+.g-line { max-width: 36ch; margin-bottom: 24px; color: var(--text); font-size: 1.22rem; line-height: 1.45; }
+.g-steps { list-style: none; counter-reset: st; display: grid; gap: 10px; margin: 0; padding: 0; }
+.g-steps li { counter-increment: st; position: relative; min-height: 54px; display: flex; align-items: center; padding: 12px 16px 12px 58px; border-radius: 16px; background: rgba(255,255,255,.04); box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); color: var(--text); font-size: 1.08rem; line-height: 1.4; }
+.g-steps li::before { content: counter(st); position: absolute; left: 13px; top: 50%; width: 31px; height: 31px; margin-top: -15.5px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font: 800 .95rem var(--font-round); }
+.g-note { margin-top: 14px; color: var(--dim); font-size: .92rem; }
+
+/* Widget and Siri: no film, a drawn Home Screen instead */
+.g-nofilm { cursor: default; display: grid; align-content: center; justify-items: center; gap: 26px; padding: 22px;
+  background: radial-gradient(120% 70% at 50% 0%, #1d2c52, #0b1020 70%); }
+.hs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; width: 100%; }
+.hs i { aspect-ratio: 1; border-radius: 22%; background: rgba(255,255,255,.1); }
+.wgt { grid-column: span 2; grid-row: span 2; position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 12px; border-radius: 20px; background: linear-gradient(160deg, #1b2540, #0e1426); box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 10px 30px -10px rgba(0,0,0,.8); text-align: left; }
+.wgt-k { position: absolute; left: 12px; top: 11px; font: 800 .58rem var(--font-round); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.wgt-ring { width: 20px; height: 20px; border-radius: 50%; border: 2.5px solid var(--accent); }
+.wgt b { font-size: .82rem; line-height: 1.2; color: #fff; }
+.mic { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; color: #fff; background: conic-gradient(from 200deg, #3ee06a, #39b8ff, #b26bff, #ff6bb0, #3ee06a); box-shadow: 0 0 30px -4px rgba(57,184,255,.6); }
+
+.g-help { max-width: 52ch; margin: 22px auto 0; }
+.g-help a { color: #9dffbf; text-underline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .g-hero { padding: 104px 0 20px; }
+  .g-jump { display: none; }
+  .g-item, .g-item:nth-child(even) { grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "head" "film" "do"; padding: 44px 0; }
+  .g-film { width: min(78vw, 290px); justify-self: center; margin: 4px 0 26px; }
+  .g-line { font-size: 1.15rem; margin-bottom: 18px; }
+}
