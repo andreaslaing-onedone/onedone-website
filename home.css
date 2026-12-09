@@ -348,3 +348,4 @@ h1.mega .l2 { display: inline-flex; align-items: flex-end; white-space: nowrap; 
 .later b { color: #c9d2e0; font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { .android-soon .pulse { animation: none; } }
 .guide-link { margin: 34px 0 0; text-align: center; }
+.pro-tag { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: var(--r-pill); vertical-align: .18em; font: 800 .6rem var(--font-round); letter-spacing: .1em; text-transform: uppercase; color: #1a1206; background: linear-gradient(90deg, #ffd59a, #9dffbf); }
