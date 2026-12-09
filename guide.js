@@ -20,6 +20,8 @@
     lang = l;
     const ui = data.ui[l];
     document.documentElement.lang = l;
+    // Links back to the home page go to the German home page when German is on.
+    document.querySelectorAll('a[href^="index.html"], a[href^="de/"]').forEach((el) => { const h = el.getAttribute('href').replace(/^(index\.html|de\/)/, ''); el.setAttribute('href', (l === 'de' ? 'de/' : 'index.html') + h); });
     document.title = ui.doc;
     document.querySelectorAll('[data-t]').forEach((el) => { if (ui[el.dataset.t] != null) el.textContent = ui[el.dataset.t]; });
     document.querySelectorAll('[data-t-html]').forEach((el) => { el.innerHTML = ui[el.dataset.tHtml]; });

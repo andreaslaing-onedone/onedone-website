@@ -358,3 +358,8 @@ h1.mega .l2 { display: inline-flex; align-items: flex-end; white-space: nowrap; 
 .busy .sub { max-width: 52ch; }
 .busy .note-small { margin-top: 18px; }
 @media (max-width: 760px) { .trust { justify-content: flex-start; gap: 10px 20px; padding: 16px 24px; } .trust li { font-size: .9rem; } }
+
+/* Language link in the header (EN / DE) */
+.nav a.lang:not(.btn) { display:inline-flex; align-items:center; justify-content:center; min-width:34px; height:28px; padding:0 8px; border:1px solid var(--hair); border-radius:999px; font-size:.78rem; font-weight:600; letter-spacing:.06em; }
+.nav a.lang:not(.btn):hover { border-color:var(--accent); }
+.shots-note { margin:14px 0 0; color:var(--dim); font-size:.85rem; }

@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ONEdone – Kleine Schritte. Große Ziele.</title>
+  <meta name="description" content="ONEdone ist die To-do-Liste fürs iPhone, die dir immer nur eine Aufgabe zeigt. Jede erledigte Aufgabe bringt dich höher, vorbei an echten Wahrzeichen, mit Buddy an deiner Seite. Kostenlos im App Store, Android folgt bald.">
+  <meta property="og:title" content="ONEdone – Kleine Schritte. Große Ziele.">
+  <meta property="og:description" content="Eine Aufgabe nach der anderen. Jede bringt dich höher. Kostenlos im App Store.">
+  <meta property="og:image" content="https://onedone.us/assets/og-small-steps.jpg">
+  <link rel="canonical" href="https://onedone.us/de/">
+  <meta property="og:url" content="https://onedone.us/de/">
+  <meta property="og:locale" content="de_DE">
+  <link rel="alternate" hreflang="en" href="https://onedone.us/">
+  <link rel="alternate" hreflang="de" href="https://onedone.us/de/">
+  <link rel="alternate" hreflang="x-default" href="https://onedone.us/">
+  <meta name="apple-itunes-app" content="app-id=6837410316">
+  <meta name="theme-color" content="#070b16">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <link rel="stylesheet" href="../home.css?v=14">
+</head>
+<body class="night home">
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="../assets/logo-neon.png" alt="ONEdone" width="69" height="54"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#why">Warum nur eins</a>
+      <a href="#features">Funktionen</a>
+      <a href="../guide?lang=de">So geht’s</a>
+      <a class="keep" href="#pro">Gratis &amp; Pro</a>
+<a class="keep lang" href="../" hreflang="en" lang="en" title="English version">EN</a>
+      <a class="btn small" href="https://apps.apple.com/de/app/onedone-live-task/id6837410316" target="_blank" rel="noopener">Laden</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. Hero: the phone's mountain continues outside it; add tasks and the steps climb out of the phone -->
+  <div class="hero" id="hero">
+    <div class="hero-scene" id="hero-scene" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow rise" style="--d:0s">Die To-do-Liste, die mit dir aufsteigt</p>
+        <h1 class="mega"><span class="l1 rise" style="--d:.08s">Kleine Schritte.</span><span class="l2 rise" style="--d:.2s">Große Ziele.<svg class="h-flag" viewBox="0 0 30 40" aria-hidden="true"><path d="M4 39V3" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M5 4l21 7-21 7z" fill="currentColor"/></svg></span></h1>
+        <p class="lead rise" style="--d:.34s">Eine Aufgabe nach der anderen. Jede erledigte Aufgabe bringt dich höher, am Eiffelturm und am Burj Khalifa vorbei bis auf die Zugspitze, mit Buddy an deiner Seite.</p>
+        <div class="store rise" style="--d:.46s">
+          <a class="store-btn" href="https://apps.apple.com/de/app/onedone-live-task/id6837410316" target="_blank" rel="noopener"><small>Laden im</small><b>App Store</b></a>
+          <span class="store-meta">Kostenlos fürs iPhone, ohne Werbung<br>Android folgt bald</span>
+        </div>
+      </div>
+      <div class="stage rise" id="stage" style="--d:.25s">
+        <div class="iphone" id="hero-phone"><div class="screen"><div class="scene"></div><div class="ui"></div></div></div>
+        <div class="steps" id="steps" aria-hidden="true"></div>
+        <form class="adder" id="adder" autocomplete="off">
+          <label class="sr-only" for="task-in">Aufgabe hinzufügen</label>
+          <input id="task-in" maxlength="26" placeholder="Aufgabe eintippen oder einfach +" enterkeyhint="done">
+          <button type="submit" aria-label="Aufgabe hinzufügen und abhaken"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+        </form>
+        <p class="adder-hint" id="adder-hint">Schreib eine Aufgabe. Buddy steigt eine Stufe.</p>
+        <p class="sr-only" role="status" id="climb-status"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-label="Wahrzeichen, an denen du in ONEdone vorbeikommst">
+    <ul>
+      <li><b>Sprungturm</b> 10 m</li><li><b>Schiefer Turm von Pisa</b> 56 m</li><li><b>Freiheitsstatue</b> 93 m</li><li><b>Kölner Dom</b> 157 m</li><li><b>Eiffelturm</b> 330 m</li><li><b>Berliner Fernsehturm</b> 368 m</li><li><b>Burj Khalifa</b> 828 m</li><li><b>Zugspitze</b> 2.962 m</li><li><b>Mont Blanc</b> 4.806 m</li><li><b>Mount Everest</b> 8.849 m</li><li><b>Rand des Weltalls</b> 100 km</li><li><b>Mond</b> 384.400 km</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li><b>Sprungturm</b> 10 m</li><li><b>Schiefer Turm von Pisa</b> 56 m</li><li><b>Freiheitsstatue</b> 93 m</li><li><b>Kölner Dom</b> 157 m</li><li><b>Eiffelturm</b> 330 m</li><li><b>Berliner Fernsehturm</b> 368 m</li><li><b>Burj Khalifa</b> 828 m</li><li><b>Zugspitze</b> 2.962 m</li><li><b>Mont Blanc</b> 4.806 m</li><li><b>Mount Everest</b> 8.849 m</li><li><b>Rand des Weltalls</b> 100 km</li><li><b>Mond</b> 384.400 km</li>
+    </ul>
+  </div>
+
+
+  <!-- Trust bar: plain facts about the app -->
+  <ul class="trust" aria-label="Was ONEdone verspricht">
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Keine Werbung</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Kein Konto nötig</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg>Kein Tracking</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>Buddy denkt auf deinem iPhone</li>
+    <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5"/></svg>Kostenlos starten</li>
+  </ul>
+
+  <!-- 2. The idea, and what research says about doing many things at once -->
+  <section id="why" class="why">
+    <div class="wrap why-grid">
+      <div class="reveal">
+        <p class="kicker">Warum nur eins</p>
+        <h2>Zu viel auf einmal ist das Problem. Nicht du.</h2>
+        <p class="sub">Wenn alles gleichzeitig auf der Liste steht, wird nichts fertig. ONEdone zeigt dir immer nur eine Aufgabe. Der Rest wartet unscharf im Hintergrund, bis du so weit bist. Erledigen, die nächste nehmen, und jede Aufgabe bringt dich ein Stück höher.</p>
+        <ol class="how-list">
+          <li><b>Wähl deine EINE Sache.</b> Die wichtigste Aufgabe bekommt oben ihre eigene Karte.</li>
+          <li><b>Machen, abhaken.</b> Sie wird zur Steinstufe, und Buddy steigt hinauf.</li>
+          <li><b>Wahrzeichen erreichen.</b> Jedes ist ein Gipfel, mit Urkunde zum Behalten.</li>
+        </ol>
+      </div>
+      <div class="focus-vis reveal" aria-hidden="true">
+        <span class="fz f1">14 E-Mails beantworten</span><span class="fz f2">Sport um 18 Uhr</span><span class="fz f3">Bank anrufen</span><span class="fz f4">Urlaub planen</span><span class="fz f5">Fahrrad flicken</span><span class="fz f6">Steuer</span>
+        <div class="fz-one"><small>EINE AUFGABE · +10 METER</small><span><i></i>Bericht schreiben</span></div>
+      </div>
+    </div>
+    <div class="wrap studies">
+      <article class="study reveal">
+        <p class="uni">Stanford University · 2009</p>
+        <h3>Wer vieles gleichzeitig jongliert, wird bei allem schlechter.</h3>
+        <p>Menschen, die regelmäßig mehrere Informationsquellen gleichzeitig nutzten, wechselten schlechter zwischen Aufgaben und ließen sich leichter ablenken als Menschen, die lieber eins nach dem anderen machen.</p>
+        <p class="cite">Ophir, Nass &amp; Wagner, <i>PNAS</i> 106 (2009). <a href="https://news.stanford.edu/stories/2009/08/multitask-research-study-082409" target="_blank" rel="noopener">Bericht der Stanford University (englisch)</a></p>
+      </article>
+      <article class="study big reveal" style="--d:.1s">
+        <p class="uni">University of Michigan · 2001</p>
+        <p class="stat"><b>40 %</b> der produktiven Zeit</p>
+        <h3>Jeder Wechsel zwischen Aufgaben kostet Zeit.</h3>
+        <p>In vier Experimenten verloren Menschen bei jedem Wechsel Zeit, bei schwierigen Aufgaben noch mehr. Der Forscher David Meyer schätzt, dass ständiges Hin und Her bis zu 40 % der produktiven Zeit kosten kann.</p>
+        <p class="cite">Rubinstein, Meyer &amp; Evans, <i>Journal of Experimental Psychology</i> (2001). <a href="https://www.apa.org/topics/research/multitasking" target="_blank" rel="noopener">American Psychological Association (englisch)</a></p>
+      </article>
+    </div>
+    <p class="wrap note-small">Die Studien untersuchen Multitasking allgemein. Sie wurden nicht mit ONEdone gemacht.</p>
+  </section>
+
+  <!-- 2b. For busy, distracted minds (no health claims) -->
+  <section id="busy" class="busy">
+    <div class="wrap">
+      <p class="kicker reveal">ADHS-freundlich</p>
+      <h2 class="reveal">Für Köpfe, in denen viel los ist.</h2>
+      <p class="sub reveal">Wenn dein Kopf ständig von einer Sache zur nächsten springt, kann dich eine lange Liste lähmen. Vielleicht ist es ADHS, vielleicht ist es einfach gerade viel. ONEdone zeigt dir eine Aufgabe, und nur die.</p>
+      <div class="feat-grid">
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="10" rx="3"/><path d="M8 12h8"/></svg></span><h3>Nur eine Sache im Blick</h3><p>Der Rest wartet unscharf. Nichts überfliegen, nichts sortieren.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4"/></svg></span><h3>Kleine Erfolge, sofort sichtbar</h3><p>Jedes Häkchen ist eine Stufe den Berg hinauf, gleich und nicht erst am Ende der Woche.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Kopf freikriegen</h3><p>Sag oder füg alles ein, was dir durch den Kopf geht. Buddy sucht die Aufgaben heraus.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h3>Ein Timer, der dich dranhält</h3><p>Ein paar Minuten für eine Aufgabe, mit Countdown auf dem Sperrbildschirm.</p></article>
+      </div>
+      <p class="note-small reveal">ONEdone ist eine To-do-App und kein Medizinprodukt. Sie erkennt oder behandelt kein ADHS.</p>
+    </div>
+  </section>
+
+  <!-- 3. The mountain starts on the phone and opens up as you scroll -->
+  <section id="climb" class="zoom-sec" aria-label="Wie der Berg wächst">
+    <div class="zoom-sticky">
+      <div class="zoom-stage" id="zoom-stage">
+        <div class="zoom-scene" id="zoom-scene" aria-hidden="true"></div>
+        <div class="zoom-dim" id="zoom-dim" aria-hidden="true"></div>
+        <div class="iphone" id="zoom-phone" aria-hidden="true"><div class="screen clear"><div class="ui"></div></div></div>
+        <div class="marks" id="marks" aria-hidden="true"></div>
+      </div>
+      <div class="zoom-copy wrap">
+        <p class="kicker">So funktioniert’s</p>
+        <div class="zc-wrap">
+          <h2 class="zc on" data-i="0">Es beginnt auf deinem iPhone.</h2>
+          <h2 class="zc" data-i="1">Jede Aufgabe bringt Meter.</h2>
+          <h2 class="zc" data-i="2">Und der Berg wächst weiter.</h2>
+        </div>
+        <p class="zoom-sub">Deine EINE Aufgabe ist 10 Meter wert, jede andere 5. Du steigst an echten Wahrzeichen vorbei, vom Sprungturm bis zum Mount Everest und zum Mond.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Skies: the scene on the phone, and its sky all around it -->
+  <section id="skies" class="skies3">
+    <div class="skies-scene" id="skies-scene" aria-hidden="true"></div>
+    <div class="wrap skies-head reveal">
+      <p class="kicker">Deine Welt</p>
+      <h2>Tag, Nacht und Polarlicht.</h2>
+      <p class="sub">Dein Berg liegt unter einem echten Himmel. Je nach Uhrzeit Sonnenaufgang, Tag, Sonnenuntergang und Nacht, kostenlos. Mit Pro: goldene Stunde, Polarlicht und Schneefall.</p>
+      <div class="swatches" role="group" aria-label="Himmel wählen">
+        <span class="sw-label">Gratis</span>
+        <button type="button" class="sw" data-sky="morning" aria-pressed="false"><i></i>Sonnenaufgang</button>
+        <button type="button" class="sw" data-sky="day" aria-pressed="false"><i></i>Tag</button>
+        <button type="button" class="sw" data-sky="evening" aria-pressed="false"><i></i>Sonnenuntergang</button>
+        <button type="button" class="sw on" data-sky="night" aria-pressed="true"><i></i>Nacht</button>
+        <span class="sw-label pro">Pro</span>
+        <button type="button" class="sw" data-sky="golden" aria-pressed="false"><i></i>Goldene Stunde</button>
+        <button type="button" class="sw" data-sky="aurora" aria-pressed="false"><i></i>Polarlicht</button>
+        <button type="button" class="sw" data-sky="snow" aria-pressed="false"><i></i>Schneefall</button>
+      </div>
+    </div>
+    <div class="skies-phone-wrap">
+      <div class="iphone" id="skies-phone"><div class="screen clear"><div class="ui"></div></div></div>
+    </div>
+  </section>
+
+  <!-- 5. Your climb: map, certificate, stats -->
+  <section class="show trio-sec">
+    <div class="wrap">
+      <div class="pair-head reveal">
+        <p class="kicker">Jeder Schritt zählt</p>
+        <h2>Eine Urkunde für jeden Gipfel.</h2>
+        <p class="sub">Deine Höhe auf einer echten Karte, eine Urkunde für jedes Wahrzeichen und dein ganzer Aufstieg als Film. Teil das Bild, deine Aufgaben bleiben auf deinem iPhone.</p>
+      </div>
+      <div class="trio">
+        <figure class="reveal"><img src="../assets/app15/higher.webp" width="720" height="1539" loading="lazy" alt="Die Karte: deine Höhe, 2.850 Meter, höher als der Burj Khalifa, auf dem Weg zur Zugspitze."><figcaption>Deine Höhe auf der Karte</figcaption></figure>
+        <figure class="reveal mid" style="--d:.1s"><img src="../assets/app15/summit.webp" width="720" height="1539" loading="lazy" alt="Gipfel-Urkunde für den Burj Khalifa, 828 Meter, mit Teilen-Knopf."><figcaption>Eine Urkunde zum Teilen</figcaption></figure>
+        <figure class="reveal" style="--d:.2s"><img src="../assets/app15/climb.webp" width="720" height="1539" loading="lazy" alt="Dein Aufstieg in diesem Monat und Jahr, dein bester Tag und deine Klettertage, mit Knopf für den ganzen Aufstieg als Film."><figcaption>Dein Aufstieg als Film</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="plan" class="show">
+    <div class="wrap show-grid">
+      <div class="show-copy reveal">
+        <p class="kicker">Planen</p>
+        <h2>Listen, Ziele und Routinen.</h2>
+        <p class="sub">Leg eine Liste einmal an und hol jeden Eintrag mit einem Tipp in den Tag. Ziele zeigen, wohin deine Aufgaben führen, und jede erledigte Aufgabe für ein Ziel ist ein Schritt dorthin.</p>
+        <p class="quote">„Ein kleiner Anfang zählt.“ <span>Buddy</span></p>
+      </div>
+      <div class="show-phone reveal">
+        <img class="float" src="../assets/app15/plan.webp" width="720" height="1539" loading="lazy" alt="Der Bereich Planen mit Zielen, Listen für Einkauf, Morgenroutine, nach der Schule und Haushalt, und Routinen.">
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Everything inside, Free and Pro -->
+  <section id="features" class="more-sec">
+    <div class="wrap">
+      <p class="kicker reveal">Alles drin</p>
+      <h2 class="reveal">Kleine App. Viel Hilfe.</h2>
+      <div class="feat-grid">
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.4 2.4 4.8-5"/></svg></span><h3>Eine Aufgabe auf einmal</h3><p>Nur was jetzt zählt. Der Rest wartet unscharf.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 20l6-10 4 6 3-4 5 8z"/></svg></span><h3>Meter für jede Aufgabe</h3><p>+10 m für deine EINE Aufgabe, +5 m für den Rest.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M6 21V4M6 5l11 4-11 4"/></svg></span><h3>Echte Wahrzeichen</h3><p>Vom Sprungturm bis zum Everest und zum Mond.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5 4.5 2.5L15 13.5"/></svg></span><h3>Gipfel-Urkunden <span class="pro-tag">Pro</span></h3><p>Ein Bild für jedes Wahrzeichen, fertig zum Teilen.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><h3>Dein Aufstieg als Film <span class="pro-tag">Pro</span></h3><p>Dein Monat und dein Jahr im Zeitraffer.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></span><h3>Sieben Himmel</h3><p>Nach Uhrzeit kostenlos. Goldene Stunde, Polarlicht und Schnee mit Pro.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Buddy schreibt die Liste</h3><p>Erzähl deinen Tag oder füg eine Notiz ein. Er findet die Aufgaben.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h3>Fokus-Timer</h3><p>Auf dem Sperrbildschirm und in der Dynamic Island.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="18" height="8" rx="2"/></svg></span><h3>Widgets</h3><p>Hak Aufgaben direkt auf dem Home-Bildschirm ab.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></span><h3>Listen und Routinen</h3><p>Einmal anlegen, mit einem Tipp in den Tag holen.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Kalender und Erinnerungen <span class="pro-tag">Pro</span></h3><p>Deine heutigen Termine und Erinnerungen auf der Liste, wenn du es erlaubst.</p></article>
+        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z"/></svg></span><h3>Siri, Kurzbefehle, iCloud</h3><p>Frag Siri, automatisiere mit Kurzbefehlen, synchronisiere mit deiner eigenen iCloud.</p></article>
+      </div>
+
+      <p class="guide-link reveal"><a class="btn ghost" href="../guide?lang=de">Jede Funktion im kurzen Film ansehen <span aria-hidden="true">→</span></a></p>
+
+      <div class="plans reveal" id="pro">
+        <div class="plan free">
+          <h3>Gratis</h3>
+          <p class="price"><span><b>0 €</b> für immer</span></p>
+          <p class="plan-sub">Alles, was du zum Losklettern brauchst.</p>
+          <ul><li>Bis zu 6 Aufgaben am Tag</li><li>Der Aufstieg an echten Wahrzeichen vorbei</li><li>Sonnenaufgang, Tag, Sonnenuntergang und Nacht, nach Uhrzeit</li><li>Buddy, Fokus-Timer, Widgets</li></ul>
+        </div>
+        <div class="plan pro">
+          <h3>Pro</h3>
+          <p class="price"><span><b>2,99 €</b> im Monat</span><span><b>17,99 €</b> im Jahr</span></p>
+          <p class="plan-sub">Dein Berg im schönsten Licht.</p>
+          <ul><li>Unbegrenzt Aufgaben</li><li>Goldene Stunde, Polarlicht und Schneefall</li><li>Filmische Grafik: mehr Sterne, Lichtstrahlen, Tiefe beim Neigen</li><li>Dein ganzer Aufstieg im Zeitraffer, eine Urkunde für jeden Gipfel</li><li>Jedes Outfit für Buddy</li><li>Dein Kalender und deine Erinnerungen auf der Liste</li></ul>
+          <a class="btn small pro-get" href="https://apps.apple.com/de/app/onedone-live-task/id6837410316" target="_blank" rel="noopener">Gratis starten, Pro in der App</a>
+        </div>
+      </div>
+      <p class="plans-note reveal">Pro ist ein In-App-Kauf: im Monat, im Jahr oder einmalig. Preise wie im deutschen App Store; in anderen Ländern zeigt der App Store den Preis für dein Land.</p>
+    </div>
+  </section>
+
+  <!-- 7. Next: Buddy as a personal assistant -->
+  <section class="show buddy-next">
+    <div class="wrap show-grid flip">
+      <div class="show-copy reveal">
+        <p class="kicker">Dein Assistent</p>
+        <h2>Buddy, dein persönlicher Assistent.</h2>
+        <p class="sub">Erzähl Buddy deinen Tag, wie er dir einfällt. Er hört die Aufgaben heraus, merkt sich Tage, Uhrzeiten und was wichtig ist, und setzt alles auf deine Liste. Morgens hilft er dir, den Tag um deine EINE Aufgabe herum zu planen.</p>
+        <ul class="ticks"><li>Sprechen oder tippen, er findet die Aufgaben</li><li>Tage, Uhrzeiten und Wichtiges, sortiert</li><li>Alles auf deinem iPhone, nichts verlässt es</li></ul>
+      </div>
+      <div class="show-phone reveal">
+        <div class="iphone shot float"><div class="screen"><img src="../assets/app15/buddy-voice.webp" width="720" height="1565" loading="lazy" alt="Buddy hat eine gesprochene Notiz gehört und vier Aufgaben gefunden: morgen den Zahnarzt anrufen, die Kinder um 15 Uhr abholen, die Rechnung an Mark schicken (wichtig), auf dem Heimweg Milch kaufen. Er fragt, ob er sie hinzufügen soll."></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. It is in the App Store -->
+  <section class="store-sec">
+    <div class="wrap">
+      <p class="kicker reveal">Jetzt erhältlich</p>
+      <h2 class="reveal">Im App Store.</h2>
+      <div class="appcard reveal">
+        <div class="app-top">
+          <img class="appicon" src="../assets/app-icon.webp" width="128" height="128" alt="ONEdone App-Symbol">
+          <div class="app-meta">
+            <h3>ONEdone- Live task</h3>
+            <p>Laing Innotech GmbH u. Co. KG</p>
+            <p class="app-cat">Produktivität</p>
+          </div>
+          <a class="get" href="https://apps.apple.com/de/app/onedone-live-task/id6837410316" target="_blank" rel="noopener">Laden</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Preis</dt><dd>Gratis</dd></div>
+          <div><dt>Alter</dt><dd>4+</dd></div>
+          <div><dt>Kategorie</dt><dd>Produktivität</dd></div>
+          <div><dt>Sprachen</dt><dd>DE, EN</dd></div>
+          <div><dt>Benötigt</dt><dd>iOS 17</dd></div>
+        </dl>
+        <div class="shots" tabindex="0" role="group" aria-label="Bilder der App, seitlich scrollen">
+          <img src="../assets/app15/steps.webp" width="720" height="1539" loading="lazy" alt="Startseite mit deiner EINEN Aufgabe und der Treppe aus erledigten Aufgaben">
+          <img src="../assets/app15/higher.webp" width="720" height="1539" loading="lazy" alt="Karte deines Aufstiegs">
+          <img src="../assets/app15/aurora.webp" width="720" height="1539" loading="lazy" alt="Startseite unter dem Polarlicht">
+          <img src="../assets/app15/climb.webp" width="720" height="1539" loading="lazy" alt="Dein Aufstieg in Zahlen">
+          <img src="../assets/app15/summit.webp" width="720" height="1539" loading="lazy" alt="Gipfel-Urkunde">
+          <img src="../assets/app15/plan.webp" width="720" height="1539" loading="lazy" alt="Bereich Planen">
+        </div>
+      </div>
+      <p class="shots-note reveal">Die Bilder zeigen die App auf Englisch. Auf einem iPhone mit deutscher Sprache ist alles auf Deutsch.</p>
+      <p class="android-soon reveal"><span class="pulse" aria-hidden="true"></span><b>Android kommt bald.</b> Folge <a href="https://www.instagram.com/onedone.us/" target="_blank" rel="noopener">@onedone.us</a>, dann erfährst du, wann es so weit ist.</p>
+    </div>
+  </section>
+
+  <section class="private">
+    <div class="wrap private-grid reveal">
+      <h2>Privat von Anfang an.</h2>
+      <p class="sub">Kein Konto, kein Tracking, keine Werbung. Alles, was du eingibst, bleibt auf deinem iPhone. Spracherkennung und Buddys Denken laufen auf dem Gerät. Schaltest du die iCloud-Synchronisierung ein, landen deine Daten in deiner eigenen iCloud.</p>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap reveal">
+      <h2 class="mega-2"><span>Kleine Schritte.</span><span class="more">Große Ziele.</span></h2>
+      <p class="sub">Fang heute mit einer Aufgabe an.</p>
+      <a class="store-btn" href="https://apps.apple.com/de/app/onedone-live-task/id6837410316" target="_blank" rel="noopener"><small>Laden im</small><b>App Store</b></a>
+      <p class="final-note">Kostenlos fürs iPhone. Android folgt bald.</p>
+    </div>
+  </section>
+  <section class="later" aria-label="Vielleicht später">
+    <div class="wrap"><p><b>Vielleicht später:</b> ein kleines E-Ink-Armband, das deine nächste Aufgabe zeigt. Bis dahin steckt alles in der App.</p></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 ONE done</span>
+    <nav><a href="https://www.instagram.com/onedone.us/" target="_blank" rel="noopener">Instagram</a><a href="../guide?lang=de">Hilfe</a><a href="../privacy.html" hreflang="en">Datenschutz</a><a href="../legal.html" hreflang="en">Impressum</a></nav>
+  </div>
+</footer>
+
+<script>window.HOME_TEXT = {"locale": "de-DE", "run": "Joggen gehen", "emails": "E-Mails beantworten", "report": "Bericht schreiben", "gym": "Sport um 18 Uhr", "bank": "Bank anrufen", "oneTag": "EINE AUFGABE · +10 METER", "today": "Heute", "plan": "Planen", "grow": "Wachsen", "ideas": ["Bericht schreiben", "Oma anrufen", "Tasche packen", "Spanisch üben", "Blumen gießen", "Zahnarzt anrufen", "10 Seiten lesen", "5 Minuten dehnen", "Tisch aufräumen"], "full": "Gipfel! Buddy hat es geschafft.", "ph": "Aufgabe eintippen oder einfach +", "restart": "Neu anfangen", "addLabel": "Aufgabe hinzufügen und abhaken", "hintFull": "Tipp auf den Knopf, um neu anzufangen.", "hintMore": "Stark. Noch eine?", "hint": "Schreib eine Aufgabe. Buddy steigt eine Stufe.", "top": "Du bist oben", "srDone": " erledigt, plus 10 Meter.", "srSummit": " Buddy ist auf dem Gipfel.", "srStep": " Buddy steigt eine Stufe.", "restarted": "Neu angefangen.", "names": {"-2": "Eiffelturm · 330 m", "-1": "Burj Khalifa · 828 m", "0": "Zugspitze · 2.962 m", "1": "Mont Blanc · 4.806 m", "2": "Mount Everest · 8.849 m"}};</script>
+<script src="../mountain.js?v=4"></script>
+<script src="../home.js?v=10"></script>
+<script src="../fun.js?v=2" defer></script>
+<!-- Cloudflare Web Analytics: counts visits without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0c30f7f3743342379477a3ee6cfdc1c6"}'></script>
+</body>
+</html>

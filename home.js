@@ -5,7 +5,10 @@
   const M = window.OneMountain;
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const $ = (s, r = document) => r.querySelector(s);
-  const fmt = (n) => n.toLocaleString('en-US') + ' m';
+  // Page texts: the German page sets window.HOME_TEXT before this script; English is the default.
+  const TX = window.HOME_TEXT || {};
+  const tx = (k, d) => (TX[k] != null ? TX[k] : d);
+  const fmt = (n) => n.toLocaleString(tx('locale', 'en-US')) + ' m';
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const clamp01 = (v) => Math.max(0, Math.min(1, v));
   const seg = (p, a, b) => clamp01((p - a) / (b - a));
@@ -35,25 +38,25 @@
     '<circle cx="16.6" cy="13.6" r="1.25" fill="#0b0f1a"/><circle cx="24.6" cy="13.6" r="1.25" fill="#0b0f1a"/><path d="M16.5 19 q3.5 3 7 0" fill="none" stroke="#0b0f1a" stroke-width="1.5" stroke-linecap="round"/></g>' +
     '<g class="eyes-shut" fill="none" stroke="#0b0f1a" stroke-width="1.5" stroke-linecap="round"><path d="M13.8 14 q2.2 1.8 4.4 0"/><path d="M21.8 14 q2.2 1.8 4.4 0"/><path d="M18 19.5h4"/></g></svg>';
 
-  const BASE = [{ t: 'Go for a run', m: 10, x: 188, y: 752, w: 336 }, { t: 'Answer emails', m: 5, x: 230, y: 705, w: 300 }];
+  const BASE = [{ t: tx('run', 'Go for a run'), m: 10, x: 188, y: 752, w: 336 }, { t: tx('emails', 'Answer emails'), m: 5, x: 230, y: 705, w: 300 }];
   const stepHTML = (s, extra = '') => '<div class="step ' + extra + '" style="--x:' + s.x + ';--y:' + s.y + ';--w:' + s.w + '"><span class="ck">' + I.check + '</span><span class="tx">' + esc(s.t) + '</span><span class="m">+' + s.m + ' m</span></div>';
   const buddyHTML = (s, sleep) => '<div class="buddy' + (sleep ? '' : ' awake') + '" style="--bx:' + (s.x - s.w / 2 + 24) + ';--by:' + (s.y - 27) + '"><div class="hop">' + BUDDY + '<span class="zz">z<i>z</i></span><span class="bubble"></span></div></div>';
   const flagHTML = (s) => '<div class="top-flag" style="--fx:' + (s.x + s.w / 2 - 34) + ';--fy:' + (s.y - 27) + '"><svg viewBox="0 0 30 50" aria-hidden="true"><path d="M3 50V3" stroke="#d6dbe4" stroke-width="2.2"/><path d="M4 4l24 8-24 8z" fill="#4ddb8c"/></svg></div>';
 
   /** The app's start screen over the mountain: top bar, the tasks waiting, the ONE task, the next summit, the tab bar. */
   function ui(el, o) {
-    o = Object.assign({ one: 'Write the report', height: 2850, peak: 'Zugspitze', goal: 2962, steps: true, sleep: false }, o);
+    o = Object.assign({ one: tx('report', 'Write the report'), height: 2850, peak: 'Zugspitze', goal: 2962, steps: true, sleep: false }, o);
     const top = BASE[1];
     el.innerHTML =
       '<div class="island"></div>' +
       '<div class="status"><b>9:41</b><span class="st-r">' + I.signal + I.wifi + I.battery + '</span></div>' +
       '<div class="topbar"><span class="g gear">' + I.gear + '</span><span class="g gadd">' + I.plus + '</span><span class="g pair">' + I.timer + I.dots + '</span></div>' +
-      '<div class="wait w1">Gym at 6 pm</div><div class="wait w2">Call the bank</div>' +
-      '<div class="one"><small>ONE TASK · +10 METRES</small><div class="one-row"><i class="ring"></i><b class="one-text">' + esc(o.one) + '</b>' + I.refresh + '</div></div>' +
+      '<div class="wait w1">' + tx('gym', 'Gym at 6 pm') + '</div><div class="wait w2">' + tx('bank', 'Call the bank') + '</div>' +
+      '<div class="one"><small>' + tx('oneTag', 'ONE TASK · +10 METRES') + '</small><div class="one-row"><i class="ring"></i><b class="one-text">' + esc(o.one) + '</b>' + I.refresh + '</div></div>' +
       '<div class="summit"><svg class="pole" viewBox="0 0 20 30" aria-hidden="true"><path d="M2 30V3" stroke="#fff" stroke-width="1.6" opacity=".9"/><path d="M2 3l15 5-15 5z" fill="#4ddb8c"/></svg>' +
       '<span class="badge"><b>' + I.mtn + '<span class="h">' + fmt(o.height) + '</span></b><small class="to">' + o.peak + ' · ' + fmt(Math.max(0, o.goal - o.height)) + '</small></span></div>' +
       (o.steps ? BASE.map((s) => stepHTML(s)).join('') + flagHTML(top) + buddyHTML(top, o.sleep) : '') +
-      '<div class="tabs"><span class="on">' + I.today + '<em>Today</em></span><span>' + I.plan + '<em>Plan</em></span><span>' + I.grow + '<em>Grow</em></span></div>';
+      '<div class="tabs"><span class="on">' + I.today + '<em>' + tx('today', 'Today') + '</em></span><span>' + I.plan + '<em>' + tx('plan', 'Plan') + '</em></span><span>' + I.grow + '<em>' + tx('grow', 'Grow') + '</em></span></div>';
   }
 
   /** Position of el inside an ancestor, in layout pixels (transforms ignored). */
@@ -73,7 +76,7 @@
     const heroEl = $('#hero'), stage = $('#stage'), phone = $('#hero-phone'), screen = phone.querySelector('.screen');
     const layer = $('#steps'), form = $('#adder'), input = $('#task-in'), hint = $('#adder-hint'), status = $('#climb-status');
     const PEAK = 'Zugspitze', GOAL = 2962;
-    const IDEAS = ['Write the report', 'Call grandma', 'Pack the bag', 'Practise Spanish', 'Water the plants', 'Book the dentist', 'Read 10 pages', 'Stretch 5 minutes', 'Clean the desk'];
+    const IDEAS = TX.ideas || ['Write the report', 'Call grandma', 'Pack the bag', 'Practise Spanish', 'Water the plants', 'Book the dentist', 'Read 10 pages', 'Stretch 5 minutes', 'Clean the desk'];
     let max = 6, start = GOAL - 60, done = [], idea = 0, busy = false, pt = 1;
     ui(screen.querySelector('.ui'), { steps: false, height: start });
     const uiEl = screen.querySelector('.ui'), oneText = uiEl.querySelector('.one-text'), ring = uiEl.querySelector('.ring');
@@ -147,9 +150,9 @@
     function setFull(full) {
       form.classList.toggle('full', full);
       input.disabled = full;
-      input.placeholder = full ? 'Summit! Buddy made it.' : 'Add a task, or just tap +';
-      form.querySelector('button').setAttribute('aria-label', full ? 'Start over' : 'Add the task and tick it off');
-      hint.textContent = full ? 'Tap the button to start over.' : done.length ? 'Nice. One more?' : 'Add a task. Buddy climbs a step.';
+      input.placeholder = full ? tx('full', 'Summit! Buddy made it.') : tx('ph', 'Add a task, or just tap +');
+      form.querySelector('button').setAttribute('aria-label', full ? tx('restart', 'Start over') : tx('addLabel', 'Add the task and tick it off'));
+      hint.textContent = full ? tx('hintFull', 'Tap the button to start over.') : done.length ? tx('hintMore', 'Nice. One more?') : tx('hint', 'Add a task. Buddy climbs a step.');
     }
     function add(text) {
       if (busy) return;
@@ -167,7 +170,7 @@
         el.style.setProperty('--fx', (201 - s.x) * pt + 'px'); el.style.setProperty('--fy', (242 - s.y) * pt + 'px');
         if (s.x + s.w / 2 > 402) setTimeout(() => edgeFlash(s.y), 160);
         ring.classList.remove('tick');
-        oneText.textContent = done.length >= max ? 'You reached the top' : nextIdea();
+        oneText.textContent = done.length >= max ? tx('top', 'You reached the top') : nextIdea();
         const last = done.length >= max;
         setTimeout(() => {
           moveBuddy(s, true); pop('+10 m', el);
@@ -176,7 +179,7 @@
           if (last) { buddy.classList.add('cheer'); buddy.querySelector('.bubble').textContent = PEAK + '!'; confetti(); }
           busy = false;
         }, calm.matches ? 0 : 420);
-        status.textContent = t + ' done, plus 10 metres.' + (last ? ' Buddy reached the summit.' : ' Buddy climbs a step.');
+        status.textContent = t + tx('srDone', ' done, plus 10 metres.') + (last ? tx('srSummit', ' Buddy reached the summit.') : tx('srStep', ' Buddy climbs a step.'));
         setFull(last);
       }, calm.matches ? 0 : 360);
     }
@@ -184,9 +187,9 @@
       done = []; idea = 0;
       layer.querySelectorAll('.step.new').forEach((e) => e.remove());
       buddy.classList.remove('cheer', 'awake'); moveBuddy(BASE[1], false);
-      oneText.textContent = 'Write the report';
+      oneText.textContent = tx('report', 'Write the report');
       showHeight(start, false); light(); setFull(false);
-      status.textContent = 'Started over.';
+      status.textContent = tx('restarted', 'Started over.');
       input.focus();
     }
     form.addEventListener('submit', (e) => { e.preventDefault(); add(input.value); input.value = ''; });
@@ -202,7 +205,7 @@
     const dim = $('#zoom-dim'), marks = $('#marks'), caps = [...sec.querySelectorAll('.zc')];
     ui(screen.querySelector('.ui'), { steps: true, height: 2850 });
     const scene = new M.Scene($('#zoom-scene'), { sky: 'golden', extend: true, screen: () => rectIn(screen, stage) });
-    const NAMES = { '-2': 'Eiffel Tower · 330 m', '-1': 'Burj Khalifa · 828 m', 0: 'Zugspitze · 2,962 m', 1: 'Mont Blanc · 4,806 m', 2: 'Mount Everest · 8,849 m' };
+    const NAMES = TX.names || { '-2': 'Eiffel Tower · 330 m', '-1': 'Burj Khalifa · 828 m', 0: 'Zugspitze · 2,962 m', 1: 'Mont Blanc · 4,806 m', 2: 'Mount Everest · 8,849 m' };
     function layout() {
       const r = rectIn(phone, stage);
       Object.assign(dim.style, { left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px' });
