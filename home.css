@@ -363,3 +363,11 @@ h1.mega .l2 { display: inline-flex; align-items: flex-end; white-space: nowrap; 
 .nav a.lang:not(.btn) { display:inline-flex; align-items:center; justify-content:center; min-width:34px; height:28px; padding:0 8px; border:1px solid var(--hair); border-radius:999px; font-size:.78rem; font-weight:600; letter-spacing:.06em; }
 .nav a.lang:not(.btn):hover { border-color:var(--accent); }
 .shots-note { margin:14px 0 0; color:var(--dim); font-size:.85rem; }
+
+/* One-time purchase, highlighted on the German Pro card */
+.plan-once { margin:14px 0 4px; padding:11px 14px; border:1px solid rgba(240,200,130,.45); border-radius:12px; background:rgba(240,200,130,.1); color:var(--text); font-size:.95rem; line-height:1.4; }
+.plan-once b { color:#f3d49a; }
+
+/* Long button texts wrap on phones instead of widening the page */
+@media (max-width:760px) { .guide-link .btn, .plan .btn { white-space:normal; text-align:center; max-width:100%; } }
+@media (max-width:374px) { footer nav { flex-wrap:wrap; } .facts { grid-template-columns:repeat(2, minmax(0,1fr)); } .facts dd, .facts dt { min-width:0; overflow-wrap:anywhere; } }
