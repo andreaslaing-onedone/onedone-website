@@ -54,3 +54,6 @@
   .g-film { width: min(78vw, 290px); justify-self: center; margin: 4px 0 26px; }
   .g-line { font-size: 1.15rem; margin-bottom: 18px; }
 }
+/* Entries the live App Store version does not have yet */
+.g-next { display: inline-block; margin: 0 0 14px; padding: 5px 12px; border: 1px solid rgba(240,200,130,.5); border-radius: var(--r-pill); background: rgba(240,200,130,.1); color: #f3d49a; font-size: .9rem; font-weight: 600; }
+.g-jump a em { font-style: normal; font-size: .78rem; color: #f3d49a; }
