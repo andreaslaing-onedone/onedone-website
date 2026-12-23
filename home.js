@@ -201,6 +201,7 @@
 
   // ---------- 2. The mountain opens up from the phone ----------
   (() => {
+    if (!$('#climb')) return;
     const sec = $('#climb'), stage = $('#zoom-stage'), phone = $('#zoom-phone'), screen = phone.querySelector('.screen');
     const dim = $('#zoom-dim'), marks = $('#marks'), caps = [...sec.querySelectorAll('.zc')];
     ui(screen.querySelector('.ui'), { steps: true, height: 2850 });
@@ -245,6 +246,7 @@
   // ---------- 3. Skies ----------
   (() => {
     const sec = $('#skies'), sceneEl = $('#skies-scene'), screen = $('#skies-phone .screen');
+    if (!sec) return;  // the 1.6 home page has no skies section
     ui(screen.querySelector('.ui'), { steps: true, height: 2850 });
     const scene = new M.Scene(sceneEl, { sky: 'night', extend: true, screen: () => rectIn(screen, sec) });
     let timer = 0;

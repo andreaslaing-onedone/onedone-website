@@ -1,10 +1,11 @@
 <!doctype html>
+<!-- built by build_home_16.py on 2026-12-24 (coming soon) -->
 <html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ONEdone – To-do-Liste fürs iPhone: immer nur eine Aufgabe</title>
-  <meta name="description" content="Die To-do-Liste fürs iPhone, die dir immer nur eine Aufgabe zeigt. Jede erledigte bringt dich höher, mit Buddy. Kostenlos starten, ohne Werbung und Konto.">
+  <meta name="description" content="Die To-do-Liste fürs iPhone, die dir immer nur eine Aufgabe zeigt, mit Buddy an deiner Seite. Bald: der Familien-Modus für Eltern und Kinder, erst die Aufgabe, dann der Spaß. Kostenlos starten, ohne Werbung und Konto.">
   <meta property="og:title" content="ONEdone – Kleine Schritte. Große Ziele.">
   <meta property="og:description" content="Eine Aufgabe nach der anderen. Jede bringt dich höher. Kostenlos im App Store.">
   <meta property="og:image" content="https://onedone.us/assets/og-small-steps.jpg">
@@ -19,6 +20,7 @@
   <link rel="icon" href="../assets/favicon.png">
   <link rel="stylesheet" href="../style.css?v=3">
   <link rel="stylesheet" href="../home.css?v=16">
+  <link rel="stylesheet" href="../spotlight.css?v=1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "ONEdone", "alternateName": ["ONE done", "onedone.us"], "url": "https://onedone.us/"}, {"@type": "MobileApplication", "name": "ONEdone", "alternateName": "ONEdone - Live task", "description": "Die To-do-Liste fürs iPhone, die dir immer nur eine Aufgabe zeigt. Jede erledigte bringt dich höher, mit Buddy. Kostenlos starten, ohne Werbung und Konto.", "url": "https://onedone.us/", "operatingSystem": "iOS 17 or later", "applicationCategory": "UtilitiesApplication", "inLanguage": ["en", "de"], "image": "https://onedone.us/assets/app-icon.webp", "installUrl": "https://apps.apple.com/de/app/onedone-live-task/id6837410316", "sameAs": ["https://www.instagram.com/onedone.us/"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}</script>
 </head>
 <body class="night home">
@@ -27,8 +29,8 @@
   <div class="wrap">
     <a class="brand" href="#top"><img src="../assets/logo-neon.png" alt="ONEdone" width="69" height="54"></a>
     <nav class="nav" aria-label="Main">
-      <a href="#why">Warum nur eins</a>
-      <a href="#features">Funktionen</a>
+      <a href="#buddy">Buddy</a>
+      <a href="#family">Familie</a>
       <a href="../guide?lang=de">So geht’s</a>
       <a class="keep" href="#pro">Gratis &amp; Pro</a>
 <a class="keep lang" href="../" hreflang="en" lang="en" title="English version">EN</a>
@@ -45,11 +47,12 @@
       <div class="hero-copy">
         <p class="eyebrow rise" style="--d:0s">Die To-do-Liste, die mit dir aufsteigt</p>
         <h1 class="mega"><span class="l1 rise" style="--d:.08s">Kleine Schritte.</span><span class="l2 rise" style="--d:.2s">Große Ziele.<svg class="h-flag" viewBox="0 0 30 40" aria-hidden="true"><path d="M4 39V3" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M5 4l21 7-21 7z" fill="currentColor"/></svg></span></h1>
-        <p class="lead rise" style="--d:.34s">Eine Aufgabe nach der anderen. Jede erledigte Aufgabe bringt dich höher, am Eiffelturm und am Burj Khalifa vorbei bis auf die Zugspitze, mit Buddy an deiner Seite.</p>
+        <p class="lead rise" style="--d:.34s">Eine Aufgabe nach der anderen. Jede erledigte bringt dich höher, mit Buddy an deiner Seite. Bald: der Familien-Modus für Eltern und Kinder.</p>
         <div class="store rise" style="--d:.46s">
           <a class="store-btn" href="https://apps.apple.com/de/app/onedone-live-task/id6837410316" target="_blank" rel="noopener"><small>Laden im</small><b>App Store</b></a>
           <span class="store-meta">Kostenlos fürs iPhone, ohne Werbung<br>Android folgt bald</span>
         </div>
+        <p class="doors rise" style="--d:.54s"><a href="#buddy"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#fff"/><circle cx="9.6" cy="12" r="1.5" fill="#0b0f1a"/><circle cx="16.4" cy="12" r="1.5" fill="#0b0f1a"/><path d="M9.8 16.4 q3.2 2.6 6.4 0" fill="none" stroke="#0b0f1a" stroke-width="1.5" stroke-linecap="round"/></svg>Buddy kennenlernen</a><a href="#family"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#3ee06a"/><g fill="none" stroke="#06210f" stroke-width="1.7" stroke-linecap="round"><circle cx="10" cy="8.6" r="2.4"/><path d="M10 11v6.5M10 17.5l-2.4 3.4M10 17.5l2.4 3.4M7 13.4h6"/><circle cx="17.2" cy="12.4" r="1.9"/><path d="M17.2 14.3v4M17.2 18.3l-1.8 2.4M17.2 18.3l1.8 2.4M15 15.8h4.4"/></g></svg>Familien-Modus</a></p>
       </div>
       <div class="stage rise" id="stage" style="--d:.25s">
         <div class="iphone" id="hero-phone"><div class="screen"><div class="scene"></div><div class="ui"></div></div></div>
@@ -84,58 +87,96 @@
     <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5"/></svg>Kostenlos starten</li>
   </ul>
 
-  <!-- 2. The idea, and what research says about doing many things at once -->
-  <section id="why" class="why">
-    <div class="wrap why-grid">
-      <div class="reveal">
-        <p class="kicker">Warum nur eins</p>
-        <h2>Zu viel auf einmal ist das Problem. Nicht du.</h2>
-        <p class="sub">Wenn alles gleichzeitig auf der Liste steht, wird nichts fertig. ONEdone zeigt dir immer nur eine Aufgabe. Der Rest wartet unscharf im Hintergrund, bis du so weit bist. Erledigen, die nächste nehmen, und jede Aufgabe bringt dich ein Stück höher.</p>
-        <ol class="how-list">
-          <li><b>Wähl deine EINE Sache.</b> Die wichtigste Aufgabe bekommt oben ihre eigene Karte.</li>
-          <li><b>Machen, abhaken.</b> Sie wird zur Steinstufe, und Buddy steigt hinauf.</li>
-          <li><b>Wahrzeichen erreichen.</b> Jedes ist ein Gipfel, mit Urkunde zum Behalten.</li>
-        </ol>
+  <!-- 1.6: Buddy in the middle. A spoken sentence becomes three tasks (spotlight.js) -->
+  <section id="buddy" class="spot spot-buddy" aria-labelledby="buddy-h">
+    <div class="wrap">
+      <h2 class="spot-h" id="buddy-h">Das ist Buddy.</h2>
+      <p class="spot-sub">Erzähl ihm deinen Tag, wie du ihn einem Freund erzählen würdest. Buddy findet die Aufgaben, die Uhrzeiten und was dringend ist, und setzt sie auf deine Liste. Er denkt auf deinem iPhone, nichts verlässt es.</p>
+      <div class="bd-stage" data-step="5">
+        <p class="bd-bubble"><mark data-t="0"><span class="w" style="--i:0">Morgen</span> <span class="w" style="--i:1">um</span> <span class="w" style="--i:2">10</span> <span class="w" style="--i:3">zum</span> <span class="w" style="--i:4">Zahnarzt,</span></mark> <mark data-t="1"><span class="w" style="--i:5">um</span> <span class="w" style="--i:6">15</span> <span class="w" style="--i:7">Uhr</span> <span class="w" style="--i:8">die</span> <span class="w" style="--i:9">Kinder</span> <span class="w" style="--i:10">abholen,</span></mark> <span class="w" style="--i:11">und</span> <mark data-t="2"><span class="w" style="--i:12">die</span> <span class="w" style="--i:13">Rechnung</span> <span class="w" style="--i:14">an</span> <span class="w" style="--i:15">Mark</span> <span class="w" style="--i:16">ist</span> <span class="w" style="--i:17">dringend.</span></mark></p>
+        <div class="bd-fig"><svg class="bd-waves" viewBox="0 0 30 46" aria-hidden="true"><path d="M24 17 q-5 6 0 12"/><path d="M17 11 q-9 12 0 24"/><path d="M10 5 q-13 18 0 36"/></svg><svg viewBox="0 0 40 60" aria-hidden="true"><g fill="none" stroke="#f4f6fb" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path class="arm-l" d="M20 29 L11 38"/><path class="arm-r" d="M20 29 L29 38"/><g class="arms-up"><path d="M20 30 L8 25 L5 11"/><path d="M20 30 L32 25 L35 11"/></g><path d="M20 25 V43"/><path d="M20 43 L13 58"/><path d="M20 43 L27 58"/></g><g class="head"><path d="M17 4 q2-4 5-1" fill="none" stroke="#0b0f1a" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="14" r="11" fill="#fff" stroke="#0b0f1a" stroke-width="1.6"/><g class="eyes-open"><ellipse cx="16" cy="13" rx="2.3" ry="2.7" fill="#fff" stroke="#0b0f1a" stroke-width="1.1"/><ellipse cx="24" cy="13" rx="2.3" ry="2.7" fill="#fff" stroke="#0b0f1a" stroke-width="1.1"/><circle cx="16.6" cy="13.6" r="1.25" fill="#0b0f1a"/><circle cx="24.6" cy="13.6" r="1.25" fill="#0b0f1a"/><path d="M16.5 19 q3.5 3 7 0" fill="none" stroke="#0b0f1a" stroke-width="1.5" stroke-linecap="round"/></g><g class="eyes-shut" fill="none" stroke="#0b0f1a" stroke-width="1.5" stroke-linecap="round"><path d="M13.8 14 q2.2 1.8 4.4 0"/><path d="M21.8 14 q2.2 1.8 4.4 0"/><path d="M18 19.5h4"/></g></g></svg><div class="bd-shadow"></div></div>
+        <ul class="bd-list" aria-label="Deine Liste">
+          <li class="bd-list-h" aria-hidden="true">Deine Liste</li>
+          <li class="bd-task in"><span class="ck" aria-hidden="true"></span><b>Zum Zahnarzt</b><small class="">Morgen, 10:00</small></li>
+          <li class="bd-task in"><span class="ck" aria-hidden="true"></span><b>Kinder abholen</b><small class="">Heute, 15:00</small></li>
+          <li class="bd-task in"><span class="ck" aria-hidden="true"></span><b>Rechnung an Mark schicken</b><small class="imp">Wichtig</small></li>
+          <li class="bd-note">Drei Aufgaben auf deiner Liste.</li>
+        </ul>
       </div>
-      <div class="focus-vis reveal" aria-hidden="true">
-        <span class="fz f1">14 E-Mails beantworten</span><span class="fz f2">Sport um 18 Uhr</span><span class="fz f3">Bank anrufen</span><span class="fz f4">Urlaub planen</span><span class="fz f5">Fahrrad flicken</span><span class="fz f6">Steuer</span>
-        <div class="fz-one"><small>EINE AUFGABE · +10 METER</small><span><i></i>Bericht schreiben</span></div>
-      </div>
+      <button class="replay" type="button">Nochmal abspielen</button>
+      <ul class="bd-facts">
+      <li><b>Sprechen oder tippen.</b><span>Buddy findet Aufgaben, Termine und was dringend ist.</span></li>
+      <li><b>Dein Morgen, geplant.</b><span>Er plant deinen Tag um deine EINE Aufgabe herum.</span></li>
+      <li><b>Eine Aufgabe von Buddy.</b><span>Keine Idee, was du tun sollst? Er gibt dir eine kleine Aufgabe, die zu deinem Tag passt.</span></li>
+      </ul>
     </div>
-    <div class="wrap studies">
-      <article class="study reveal">
-        <p class="uni">Stanford University · 2009</p>
-        <h3>Wer vieles gleichzeitig jongliert, wird bei allem schlechter.</h3>
-        <p>Menschen, die regelmäßig mehrere Informationsquellen gleichzeitig nutzten, wechselten schlechter zwischen Aufgaben und ließen sich leichter ablenken als Menschen, die lieber eins nach dem anderen machen.</p>
-        <p class="cite">Ophir, Nass &amp; Wagner, <i>PNAS</i> 106 (2009). <a href="https://news.stanford.edu/stories/2009/08/multitask-research-study-082409" target="_blank" rel="noopener">Bericht der Stanford University (englisch)</a></p>
-      </article>
-      <article class="study big reveal" style="--d:.1s">
-        <p class="uni">University of Michigan · 2001</p>
-        <p class="stat"><b>40 %</b> der produktiven Zeit</p>
-        <h3>Jeder Wechsel zwischen Aufgaben kostet Zeit.</h3>
-        <p>In vier Experimenten verloren Menschen bei jedem Wechsel Zeit, bei schwierigen Aufgaben noch mehr. Der Forscher David Meyer schätzt, dass ständiges Hin und Her bis zu 40 % der produktiven Zeit kosten kann.</p>
-        <p class="cite">Rubinstein, Meyer &amp; Evans, <i>Journal of Experimental Psychology</i> (2001). <a href="https://www.apa.org/topics/research/multitasking" target="_blank" rel="noopener">American Psychological Association (englisch)</a></p>
-      </article>
-    </div>
-    <p class="wrap note-small">Die Studien untersuchen Multitasking allgemein. Sie wurden nicht mit ONEdone gemacht.</p>
   </section>
 
-  <!-- 2b. For busy, distracted minds (no health claims) -->
-  <section id="busy" class="busy">
+  <!-- 1.6: family mode. Two iPhones, the task goes over, the photo comes back, the minutes go over (spotlight.js) -->
+  <section id="family" class="spot spot-family" aria-labelledby="family-h">
     <div class="wrap">
-      <p class="kicker reveal">ADHS-freundlich</p>
-      <h2 class="reveal">Für Köpfe, in denen viel los ist.</h2>
-      <p class="sub reveal">Wenn dein Kopf ständig von einer Sache zur nächsten springt, kann dich eine lange Liste lähmen. Vielleicht ist es ADHS, vielleicht ist es einfach gerade viel. ONEdone zeigt dir eine Aufgabe, und nur die.</p>
-      <div class="feat-grid">
-        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="10" rx="3"/><path d="M8 12h8"/></svg></span><h3>Nur eine Sache im Blick</h3><p>Der Rest wartet unscharf. Nichts überfliegen, nichts sortieren.</p></article>
-        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4V8h4"/></svg></span><h3>Kleine Erfolge, sofort sichtbar</h3><p>Jedes Häkchen ist eine Stufe den Berg hinauf, gleich und nicht erst am Ende der Woche.</p></article>
-        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><h3>Kopf freikriegen</h3><p>Sag oder füg alles ein, was dir durch den Kopf geht. Buddy sucht die Aufgaben heraus.</p></article>
-        <article class="feat reveal"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span><h3>Ein Timer, der dich dranhält</h3><p>Ein paar Minuten für eine Aufgabe, mit Countdown auf dem Sperrbildschirm.</p></article>
+      <p class="spot-new soon">Kommt bald</p>
+      <h2 class="spot-h" id="family-h">Erst die Aufgabe. <span class="g">Dann der Spaß.</span></h2>
+      <p class="spot-sub">Der Familien-Modus kommt mit dem nächsten Update. Er verbindet dein iPhone mit dem deines Kindes: Du schickst eine Aufgabe und legst fest, wie viel freie Zeit es dafür gibt. Ist sie erledigt, gehören die Minuten deinem Kind.</p>
+      <div class="fm-stage" data-step="4" aria-hidden="true">
+        <div class="fm-phone fm-parent">
+          <p class="fm-who">Dein iPhone</p>
+          <div class="fm-dev"><div class="fm-scr">
+            <div class="fm-view p-compose">
+              <p class="fm-title">Familie</p><p class="fm-dim">Lena</p>
+              <div class="fm-card">
+                <p class="fm-lab">Neue Aufgabe für Lena</p>
+                <div class="fm-field"><span class="p-text" data-text="Zimmer aufräumen">Zimmer aufräumen</span><span class="caret" hidden></span></div>
+                <div class="fm-chips"><span class="">30 Min.</span><span class="p-chip sel">60 Min.</span><span class="">90 Min.</span></div>
+                <span class="fm-btn p-send" data-label="Schicken" data-done="Geschickt">Geschickt</span>
+              </div>
+              <p class="fm-wait p-wait">Wartet auf Lena</p>
+            </div>
+            <div class="fm-view p-check on">
+              <p class="fm-title">Prüfen</p>
+              <img class="fm-photo" src="../assets/family/room.webp" width="560" height="760" loading="lazy" alt="Foto eines aufgeräumten Zimmers, vom Kind geschickt">
+              <p class="fm-cap">Zimmer aufräumen<small>von Lena · +60 Min. freie Zeit</small></p>
+              <div class="fm-row"><span class="fm-btn ghost">Nochmal</span><span class="fm-btn p-ok">Passt, +60 Min.</span></div>
+              <div class="fm-toast p-toast on">Lena hat 60 Min. freie Zeit</div>
+            </div>
+          </div></div>
+        </div>
+        <div class="fm-phone fm-child">
+          <p class="fm-who">Lenas iPhone</p>
+          <div class="fm-dev"><div class="fm-scr">
+            <div class="fm-view c-empty"><p class="fm-title">Hallo Lena!</p><p class="fm-dim">Gerade nichts zu tun.</p></div>
+            <div class="fm-view c-task">
+              <p class="fm-title">Hallo Lena!</p><p class="fm-dim">Gerade nichts zu tun.</p>
+              <div class="fm-card"><p class="fm-lab">Aufgaben von Mama</p>
+                <div class="fm-task"><b>Zimmer aufräumen</b><em>+60 Min.</em><span class="fm-btn c-doit" data-label="Mach ich" data-done="Fertig? Foto schicken">Mach ich</span></div>
+              </div>
+            </div>
+            <div class="fm-view c-sent">
+              <p class="fm-title">Hallo Lena!</p><p class="fm-dim">Aufgaben von Mama</p>
+              <div class="fm-card fm-thumb"><img src="../assets/family/room.webp" alt=""><p><b>An Mama geschickt</b><br><span class="fm-dim">Wartet auf „Passt“</span></p></div>
+            </div>
+            <div class="fm-view c-timer on">
+              <p class="fm-title">Hallo Lena!</p><p class="fm-dim">1 von 1 heute erledigt</p>
+              <div class="fm-card fm-timer"><svg class="fm-ring" viewBox="0 0 40 40"><circle class="bg" cx="20" cy="20" r="18"/><circle class="fg" cx="20" cy="20" r="18"/><g transform="translate(8 8)"><path d="M10 7.5v9l7.5-4.5z"/></g></svg>
+                <div><span class="fm-clock c-clock">60:00</span><small>freie Zeit übrig</small><small class="g">Stoppen und Rest aufheben</small></div></div>
+              <div class="fm-card fm-done" style="margin-top:4cqw"><p class="fm-lab">Aufgaben von Mama</p><div class="fm-task"><b>Zimmer aufräumen</b><em>+60 Min.</em></div></div>
+            </div>
+          </div></div>
+        </div>
+        <div class="fm-fly" data-task="Zimmer aufräumen · +60 Min." data-photo='<img src="../assets/family/room.webp" alt="">' data-minutes="+60 Min."></div>
       </div>
-      <p class="guide-link reveal"><a class="btn ghost" href="/de/immer-nur-eine-aufgabe.html">Immer nur eine Aufgabe <span aria-hidden="true">→</span></a></p>
-      <p class="note-small reveal">ONEdone ist eine To-do-App und kein Medizinprodukt. Sie erkennt oder behandelt kein ADHS.</p>
+      <ol class="fm-steps" aria-label="So funktioniert der Familien-Modus, Schritt für Schritt">
+      <li><button type="button" class="on"><span class="n">1</span><b>Du schickst eine Aufgabe.</b><span>Und legst fest, wie viel freie Zeit es dafür gibt.</span></button></li>
+      <li><button type="button" class="on"><span class="n">2</span><b>Dein Kind tippt auf „Mach ich“.</b><span>Und legt los.</span></button></li>
+      <li><button type="button" class="on"><span class="n">3</span><b>Ein Foto, wenn es fertig ist.</b><span>Wenn es mag.</span></button></li>
+      <li><button type="button" class="on now"><span class="n">4</span><b>Du sagst „Passt“.</b><span>Die Minuten sind da.</span></button></li>
+      </ol>
+      <button class="replay" type="button">Nochmal abspielen</button>
+      <p class="fm-more"><span>Kommt mit dem nächsten Update. Ihr braucht beide ein iPhone mit ONE done.</span></p>
     </div>
   </section>
+
+
 
   <!-- 3. The mountain starts on the phone and opens up as you scroll -->
   <section id="climb" class="zoom-sec" aria-label="Wie der Berg wächst">
@@ -158,59 +199,8 @@
     </div>
   </section>
 
-  <!-- 4. Skies: the scene on the phone, and its sky all around it -->
-  <section id="skies" class="skies3">
-    <div class="skies-scene" id="skies-scene" aria-hidden="true"></div>
-    <div class="wrap skies-head reveal">
-      <p class="kicker">Deine Welt</p>
-      <h2>Tag, Nacht und Polarlicht.</h2>
-      <p class="sub">Dein Berg liegt unter einem echten Himmel. Je nach Uhrzeit Sonnenaufgang, Tag, Sonnenuntergang und Nacht, kostenlos. Mit Pro: goldene Stunde, Polarlicht und Schneefall.</p>
-      <div class="swatches" role="group" aria-label="Himmel wählen">
-        <span class="sw-label">Gratis</span>
-        <button type="button" class="sw" data-sky="morning" aria-pressed="false"><i></i>Sonnenaufgang</button>
-        <button type="button" class="sw" data-sky="day" aria-pressed="false"><i></i>Tag</button>
-        <button type="button" class="sw" data-sky="evening" aria-pressed="false"><i></i>Sonnenuntergang</button>
-        <button type="button" class="sw on" data-sky="night" aria-pressed="true"><i></i>Nacht</button>
-        <span class="sw-label pro">Pro</span>
-        <button type="button" class="sw" data-sky="golden" aria-pressed="false"><i></i>Goldene Stunde</button>
-        <button type="button" class="sw" data-sky="aurora" aria-pressed="false"><i></i>Polarlicht</button>
-        <button type="button" class="sw" data-sky="snow" aria-pressed="false"><i></i>Schneefall</button>
-      </div>
-    </div>
-    <div class="skies-phone-wrap">
-      <div class="iphone" id="skies-phone"><div class="screen clear"><div class="ui"></div></div></div>
-    </div>
-  </section>
 
-  <!-- 5. Your climb: map, certificate, stats -->
-  <section class="show trio-sec">
-    <div class="wrap">
-      <div class="pair-head reveal">
-        <p class="kicker">Jeder Schritt zählt</p>
-        <h2>Eine Urkunde für jeden Gipfel.</h2>
-        <p class="sub">Deine Höhe auf einer echten Karte, eine Urkunde für jedes Wahrzeichen und dein ganzer Aufstieg als Film. Teil das Bild, deine Aufgaben bleiben auf deinem iPhone.</p>
-      </div>
-      <div class="trio">
-        <figure class="reveal"><img src="../assets/app15/higher.webp" width="720" height="1539" loading="lazy" alt="Die Karte: deine Höhe, 2.850 Meter, höher als der Burj Khalifa, auf dem Weg zur Zugspitze."><figcaption>Deine Höhe auf der Karte</figcaption></figure>
-        <figure class="reveal mid" style="--d:.1s"><img src="../assets/app15/summit.webp" width="720" height="1539" loading="lazy" alt="Gipfel-Urkunde für den Burj Khalifa, 828 Meter, mit Teilen-Knopf."><figcaption>Eine Urkunde zum Teilen</figcaption></figure>
-        <figure class="reveal" style="--d:.2s"><img src="../assets/app15/climb.webp" width="720" height="1539" loading="lazy" alt="Dein Aufstieg in diesem Monat und Jahr, dein bester Tag und deine Klettertage, mit Knopf für den ganzen Aufstieg als Film."><figcaption>Dein Aufstieg als Film</figcaption></figure>
-      </div>
-    </div>
-  </section>
 
-  <section id="plan" class="show">
-    <div class="wrap show-grid">
-      <div class="show-copy reveal">
-        <p class="kicker">Planen</p>
-        <h2>Listen, Ziele und Routinen.</h2>
-        <p class="sub">Leg eine Liste einmal an und hol jeden Eintrag mit einem Tipp in den Tag. Ziele zeigen, wohin deine Aufgaben führen, und jede erledigte Aufgabe für ein Ziel ist ein Schritt dorthin.</p>
-        <p class="quote">„Ein kleiner Anfang zählt.“ <span>Buddy</span></p>
-      </div>
-      <div class="show-phone reveal">
-        <img class="float" src="../assets/app15/plan.webp" width="720" height="1539" loading="lazy" alt="Der Bereich Planen mit Zielen, Listen für Einkauf, Morgenroutine, nach der Schule und Haushalt, und Routinen.">
-      </div>
-    </div>
-  </section>
 
   <!-- 6. Everything inside, Free and Pro -->
   <section id="features" class="more-sec">
@@ -254,20 +244,6 @@
     </div>
   </section>
 
-  <!-- 7. Next: Buddy as a personal assistant -->
-  <section class="show buddy-next">
-    <div class="wrap show-grid flip">
-      <div class="show-copy reveal">
-        <p class="kicker">Dein Assistent</p>
-        <h2>Buddy, dein persönlicher Assistent.</h2>
-        <p class="sub">Erzähl Buddy deinen Tag, wie er dir einfällt. Er hört die Aufgaben heraus, merkt sich Tage, Uhrzeiten und was wichtig ist, und setzt alles auf deine Liste. Morgens hilft er dir, den Tag um deine EINE Aufgabe herum zu planen.</p>
-        <ul class="ticks"><li>Sprechen oder tippen, er findet die Aufgaben</li><li>Tage, Uhrzeiten und Wichtiges, sortiert</li><li>Alles auf deinem iPhone, nichts verlässt es</li></ul>
-      </div>
-      <div class="show-phone reveal">
-        <div class="iphone shot float"><div class="screen"><img src="../assets/app15/buddy-voice.webp" width="720" height="1565" loading="lazy" alt="Buddy hat eine gesprochene Notiz gehört und vier Aufgaben gefunden: morgen den Zahnarzt anrufen, die Kinder um 15 Uhr abholen, die Rechnung an Mark schicken (wichtig), auf dem Heimweg Milch kaufen. Er fragt, ob er sie hinzufügen soll."></div></div>
-      </div>
-    </div>
-  </section>
 
   <!-- 8. It is in the App Store -->
   <section class="store-sec">
@@ -320,9 +296,6 @@
       <p class="final-note">Kostenlos fürs iPhone. Android folgt bald.</p>
     </div>
   </section>
-  <section class="later" aria-label="Vielleicht später">
-    <div class="wrap"><p><b>Vielleicht später:</b> ein kleines E-Ink-Armband, das deine nächste Aufgabe zeigt. Bis dahin steckt alles in der App.</p></div>
-  </section>
 </main>
 
 <footer>
@@ -334,7 +307,8 @@
 
 <script>window.HOME_TEXT = {"locale": "de-DE", "run": "Joggen gehen", "emails": "E-Mails beantworten", "report": "Bericht schreiben", "gym": "Sport um 18 Uhr", "bank": "Bank anrufen", "oneTag": "EINE AUFGABE · +10 METER", "today": "Heute", "plan": "Planen", "grow": "Wachsen", "ideas": ["Bericht schreiben", "Oma anrufen", "Tasche packen", "Spanisch üben", "Blumen gießen", "Zahnarzt anrufen", "10 Seiten lesen", "5 Minuten dehnen", "Tisch aufräumen"], "full": "Gipfel! Buddy hat es geschafft.", "ph": "Aufgabe eintippen oder einfach +", "restart": "Neu anfangen", "addLabel": "Aufgabe hinzufügen und abhaken", "hintFull": "Tipp auf den Knopf, um neu anzufangen.", "hintMore": "Stark. Noch eine?", "hint": "Schreib eine Aufgabe. Buddy steigt eine Stufe.", "top": "Du bist oben", "srDone": " erledigt, plus 10 Meter.", "srSummit": " Buddy ist auf dem Gipfel.", "srStep": " Buddy steigt eine Stufe.", "restarted": "Neu angefangen.", "names": {"-2": "Eiffelturm · 330 m", "-1": "Burj Khalifa · 828 m", "0": "Zugspitze · 2.962 m", "1": "Mont Blanc · 4.806 m", "2": "Mount Everest · 8.849 m"}};</script>
 <script src="../mountain.js?v=4"></script>
-<script src="../home.js?v=10"></script>
+<script src="../home.js?v=11"></script>
+<script src="../spotlight.js?v=1" defer></script>
 <script src="../fun.js?v=2" defer></script>
 <!-- Cloudflare Web Analytics: counts visits without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0c30f7f3743342379477a3ee6cfdc1c6"}'></script>
 </body>
